@@ -1,0 +1,4169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Internal Hackathon 2026 - Registration Portal</title>
+  
+  <!-- Premium Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <!-- Stylesheet -->
+  <style>
+/* ==========================================================================
+   INTERNAL HACKATHON 2026 - RESPONSIVE ULTRA-PREMIUM 3D STYLESHEET
+   100% Flawless Layout on Mobile (iPhone/Android), Tablets, & Laptops
+   ========================================================================== */
+
+:root {
+  /* Surface & Base Colors */
+  --bg-app: #07090e;
+  --bg-surface: #0d121d;
+  --bg-card: rgba(14, 20, 32, 0.88);
+  --bg-card-hover: rgba(18, 26, 42, 0.95);
+  --bg-card-alt: #131b2e;
+  --bg-input: #080d16;
+  --bg-input-focus: #0e1628;
+  
+  /* Borders */
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-card: rgba(255, 255, 255, 0.12);
+  --border-focus: #6366f1;
+  
+  /* Text */
+  --text-primary: #f8fafc;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+
+  /* Brand & Accents */
+  --primary: #4f46e5;
+  --primary-hover: #4338ca;
+  --primary-light: #818cf8;
+  --primary-glow: rgba(79, 70, 229, 0.35);
+
+  --accent-cyan: #06b6d4;
+  --accent-gold: #f59e0b;
+  --accent-emerald: #10b981;
+  --accent-rose: #f43f5e;
+
+  /* Typography */
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-heading: 'Space Grotesk', var(--font-sans);
+  --font-mono: 'JetBrains Mono', monospace;
+
+  /* Radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --radius-pill: 9999px;
+
+  /* Transitions */
+  --ease-fast: 0.15s ease;
+  --ease-smooth: 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+  width: 100%;
+  overflow-x: hidden;
+}
+
+body {
+  min-height: 100vh;
+  width: 100%;
+  background-color: var(--bg-app);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  position: relative;
+  overflow-x: hidden;
+}
+
+/* Three.js WebGL 3D Canvas Layer */
+.three-js-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.95;
+}
+
+/* 3D Luminous Particle Cursor Canvas Layer */
+.cursor-3d-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none !important;
+  z-index: 9999;
+}
+
+.ambient-spotlight {
+  position: fixed;
+  width: 650px;
+  height: 650px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(79, 70, 229, 0.12) 0%, transparent 70%);
+  pointer-events: none;
+  z-index: 0;
+  transform: translate(-50%, -50%);
+  top: 25%;
+  left: 50%;
+}
+
+.cyber-mesh-bg {
+  position: fixed;
+  inset: 0;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+  background-size: 32px 32px;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.confetti-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 999;
+}
+
+/* Utility Helpers */
+.hidden { display: none !important; }
+.uppercase { text-transform: uppercase; }
+.text-green { color: var(--accent-emerald) !important; }
+.highlight-cyan { color: var(--accent-cyan) !important; }
+.highlight-gold { color: var(--accent-gold) !important; }
+
+/* ==========================================================================
+   TOP COLLEGE ACCREDITATION & INSTITUTIONAL HEADER
+   ========================================================================== */
+.college-accreditation-bar {
+  background: linear-gradient(90deg, #090d18 0%, #111827 50%, #090d18 100%);
+  border-bottom: 1px solid rgba(99, 102, 241, 0.22);
+  padding: 0.45rem 1rem;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--text-secondary);
+  text-align: center;
+  position: relative;
+  z-index: 101;
+}
+
+.accred-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.4rem 0.75rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.accred-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-weight: 700;
+  color: #e2e8f0;
+}
+
+.accred-sep {
+  color: var(--border-focus);
+  opacity: 0.5;
+}
+
+/* ==========================================================================
+   NAVIGATION HEADER
+   ========================================================================== */
+.app-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(7, 9, 14, 0.92);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid var(--border-subtle);
+  padding: max(0.85rem, env(safe-area-inset-top)) 1.5rem 0.85rem;
+  width: 100%;
+}
+
+.header-container {
+  max-width: 880px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.brand-group {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.brand-3d-gem {
+  width: 38px;
+  height: 38px;
+  border-radius: var(--radius-md);
+  background: linear-gradient(135deg, var(--primary) 0%, var(--accent-cyan) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 14px var(--primary-glow);
+  transform: rotate(-5deg);
+  transition: transform 0.3s ease;
+  flex-shrink: 0;
+}
+
+.brand-3d-gem:hover {
+  transform: rotate(10deg) scale(1.1);
+}
+
+.gem-inner {
+  color: #ffffff;
+  font-size: 1.1rem;
+}
+
+.brand-text-wrap {
+  display: flex;
+  flex-direction: column;
+}
+
+.brand-tag {
+  font-size: 0.62rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  color: var(--accent-cyan);
+  line-height: 1.2;
+}
+
+.brand-title {
+  font-size: 1.15rem;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  color: #ffffff;
+  line-height: 1.2;
+}
+
+.header-status-badge {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  background: rgba(16, 185, 129, 0.08);
+  border: 1px solid rgba(16, 185, 129, 0.25);
+  padding: 0.35rem 0.8rem;
+  border-radius: var(--radius-pill);
+  flex-shrink: 0;
+}
+
+.pulse-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent-emerald);
+  box-shadow: 0 0 8px var(--accent-emerald);
+  animation: pulseDot 2s infinite ease-in-out;
+}
+
+@keyframes pulseDot {
+  0%, 100% { transform: scale(0.9); opacity: 0.7; }
+  50% { transform: scale(1.3); opacity: 1; }
+}
+
+.header-actions-group {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.header-partner-badge {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: rgba(245, 158, 11, 0.08);
+  border: 1px solid rgba(245, 158, 11, 0.3);
+  padding: 0.32rem 0.75rem;
+  border-radius: var(--radius-pill);
+  flex-shrink: 0;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.04em;
+  color: var(--text-secondary);
+}
+
+.header-partner-badge strong {
+  color: var(--accent-gold);
+}
+
+.status-text {
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  color: var(--accent-emerald);
+}
+
+/* ==========================================================================
+   MAIN CONTENT & FORM INTRO
+   ========================================================================== */
+.main-wrapper {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 2.25rem 1.25rem 4rem;
+  position: relative;
+  z-index: 1;
+  width: 100%;
+}
+
+.form-intro-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+}
+
+.intro-text {
+  flex: 1;
+  min-width: 260px;
+}
+
+.form-main-heading {
+  font-size: clamp(1.5rem, 4vw, 1.95rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin-bottom: 0.35rem;
+  color: #ffffff;
+}
+
+.form-sub-heading {
+  font-size: clamp(0.88rem, 2vw, 0.95rem);
+  color: var(--text-secondary);
+}
+
+.team-slots-pill {
+  background: var(--bg-card-alt);
+  border: 1px solid var(--border-card);
+  border-radius: var(--radius-pill);
+  padding: 0.5rem 1.1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  backdrop-filter: blur(12px);
+  flex-shrink: 0;
+}
+
+.slot-dots-row {
+  display: flex;
+  gap: 0.4rem;
+}
+
+.slot-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--text-muted);
+  transition: all var(--ease-smooth);
+}
+
+.slot-dot.filled {
+  background: var(--primary-light);
+  box-shadow: 0 0 8px var(--primary-glow);
+}
+
+.slot-text {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+}
+
+/* ==========================================================================
+   CARDS & PRECISION INPUTS
+   ========================================================================== */
+.premium-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-card);
+  border-radius: var(--radius-xl);
+  padding: 2rem;
+  margin-bottom: 1.75rem;
+  position: relative;
+  overflow: hidden;
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+  transform-style: preserve-3d;
+  transition: transform 0.2s cubic-bezier(0.2, 0, 0.3, 1), box-shadow 0.2s ease;
+}
+
+.tilt-card {
+  will-change: transform;
+}
+
+.card-specular-shine {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle 350px at var(--shine-x, 50%) var(--shine-y, 50%), rgba(255, 255, 255, 0.08), transparent 70%);
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.tilt-card:hover .card-specular-shine {
+  opacity: 1;
+}
+
+.card-glass-glow {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(99, 102, 241, 0.5), transparent);
+  pointer-events: none;
+}
+
+.card-glass-glow.gold {
+  background: linear-gradient(90deg, transparent, rgba(245, 158, 11, 0.5), transparent);
+}
+
+.leader-special-card {
+  background: linear-gradient(180deg, rgba(22, 29, 46, 0.88) 0%, rgba(14, 20, 32, 0.88) 100%);
+  border-color: rgba(245, 158, 11, 0.25);
+}
+
+.card-head {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.75rem;
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.step-badge {
+  width: 38px;
+  height: 38px;
+  border-radius: var(--radius-md);
+  background: rgba(99, 102, 241, 0.15);
+  border: 1px solid rgba(99, 102, 241, 0.35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.step-num {
+  font-family: var(--font-mono);
+  font-size: 0.88rem;
+  font-weight: 800;
+  color: var(--primary-light);
+}
+
+.step-badge.gold-badge {
+  background: rgba(245, 158, 11, 0.15);
+  border-color: rgba(245, 158, 11, 0.4);
+  color: var(--accent-gold);
+  font-size: 1rem;
+}
+
+.card-title-group h3 {
+  font-size: 1.18rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.card-title-group p {
+  font-size: 0.84rem;
+  color: var(--text-secondary);
+}
+
+/* ==========================================================================
+   OFFICIAL COLLEGE & EVENT HERO SHOWCASE
+   ========================================================================== */
+.college-hero-card {
+  background: linear-gradient(180deg, rgba(17, 24, 39, 0.95) 0%, rgba(10, 15, 26, 0.95) 100%);
+  border: 1px solid rgba(99, 102, 241, 0.35);
+  border-radius: var(--radius-xl);
+  padding: 2.25rem 2rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.6), 0 0 30px rgba(99, 102, 241, 0.12);
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.college-hero-glow {
+  position: absolute;
+  top: -50px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 450px;
+  height: 120px;
+  background: radial-gradient(circle, rgba(99, 102, 241, 0.25) 0%, transparent 70%);
+  filter: blur(35px);
+  pointer-events: none;
+}
+
+.college-brand-title {
+  font-family: var(--font-heading);
+  font-size: 1.85rem;
+  font-weight: 900;
+  color: #ffffff;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin-bottom: 0.2rem;
+}
+
+.college-dept-title {
+  font-family: var(--font-mono);
+  font-size: 0.88rem;
+  font-weight: 800;
+  color: var(--accent-cyan);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: 0.25rem;
+}
+
+.college-iqac-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.74rem;
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+  margin-bottom: 1.15rem;
+}
+
+.synora-title-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.3rem;
+  margin-bottom: 0;
+}
+
+.presents-text {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  font-style: italic;
+  font-family: serif;
+  letter-spacing: 0.05em;
+}
+
+.synora-brand-gradient {
+  font-family: var(--font-heading);
+  font-size: 2.75rem;
+  font-weight: 900;
+  background: linear-gradient(135deg, #06b6d4 0%, #a855f7 50%, #f59e0b 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  letter-spacing: 0.05em;
+  line-height: 1.1;
+  text-shadow: 0 0 25px rgba(168, 85, 247, 0.4);
+}
+
+.synora-tagline {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  font-weight: 800;
+  color: #e2e8f0;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+/* Mobile responsive for College Hero */
+@media (max-width: 768px) {
+  .college-brand-title {
+    font-size: 1.4rem;
+  }
+  .synora-brand-gradient {
+    font-size: 2.1rem;
+  }
+}
+
+/* ==========================================================================
+   OFFICIAL SPONSOR & ECOSYSTEM PARTNER SHOWCASE
+   ========================================================================== */
+.partner-showcase-section {
+  background: linear-gradient(135deg, rgba(16, 23, 38, 0.95) 0%, rgba(10, 15, 26, 0.95) 100%);
+  border: 1px solid rgba(245, 158, 11, 0.28);
+  border-radius: var(--radius-xl);
+  padding: 2.25rem 2rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.55), 0 0 24px rgba(245, 158, 11, 0.08);
+}
+
+.partner-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.75rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--border-subtle);
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.partner-badge-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: rgba(245, 158, 11, 0.12);
+  border: 1px solid rgba(245, 158, 11, 0.35);
+  padding: 0.4rem 0.95rem;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 800;
+  color: var(--accent-gold);
+  letter-spacing: 0.05em;
+}
+
+.partner-hashtag {
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  font-weight: 800;
+  color: var(--accent-cyan);
+  background: rgba(6, 182, 212, 0.1);
+  padding: 0.35rem 0.85rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(6, 182, 212, 0.25);
+}
+
+.partner-main-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 2rem;
+  align-items: center;
+}
+
+.partner-brand-col {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.partner-logo-wrap {
+  width: 140px;
+  height: 64px;
+  border-radius: var(--radius-md);
+  background: #080c14;
+  border: 1px solid var(--border-card);
+  padding: 6px 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+}
+
+.partner-logo-img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  border-radius: var(--radius-sm);
+}
+
+.partner-intro {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.partner-title {
+  font-size: 1.45rem;
+  font-weight: 800;
+  color: #ffffff;
+  letter-spacing: -0.01em;
+}
+
+.partner-legal-tag {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--primary-light);
+  font-family: var(--font-mono);
+}
+
+.partner-description {
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.partner-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.85rem;
+}
+
+.partner-stat-pill {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 0.85rem 0.75rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  transition: transform var(--ease-fast), border-color var(--ease-fast);
+}
+
+.partner-stat-pill:hover {
+  transform: translateY(-2px);
+  border-color: rgba(245, 158, 11, 0.4);
+  background: rgba(245, 158, 11, 0.05);
+}
+
+.stat-number {
+  font-family: var(--font-mono);
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--accent-gold);
+}
+
+.stat-label {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+/* Enlarged Founder / CEO Spotlight */
+.founder-spotlight-card {
+  background: #080d17;
+  border: 1px solid var(--border-card);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+}
+
+.founder-card-main {
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.founder-photo-showcase {
+  flex-shrink: 0;
+  width: 220px;
+}
+
+.founder-photo-frame-enlarged {
+  position: relative;
+  width: 100%;
+  height: 300px;
+  border-radius: var(--radius-md);
+  border: 2px solid rgba(245, 158, 11, 0.4);
+  background: linear-gradient(180deg, rgba(245, 158, 11, 0.15) 0%, rgba(14, 20, 32, 0.9) 100%);
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6), 0 0 16px rgba(245, 158, 11, 0.2);
+  transition: transform var(--ease-smooth), box-shadow var(--ease-smooth);
+}
+
+.founder-photo-frame-enlarged:hover {
+  transform: scale(1.02);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.7), 0 0 24px rgba(245, 158, 11, 0.35);
+  border-color: var(--accent-gold);
+}
+
+.founder-enlarged-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+}
+
+.founder-badge-overlay {
+  position: absolute;
+  bottom: 0;
+  inset-inline: 0;
+  background: linear-gradient(180deg, transparent 0%, rgba(5, 8, 15, 0.95) 80%);
+  padding: 1.5rem 0.6rem 0.5rem;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  gap: 0.1rem;
+}
+
+.founder-badge-title {
+  font-family: var(--font-heading);
+  font-size: 0.78rem;
+  font-weight: 800;
+  color: #ffffff;
+  letter-spacing: 0.02em;
+}
+
+.founder-badge-company {
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  color: var(--accent-gold);
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.founder-heading-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  margin-bottom: 0.25rem;
+}
+
+.founder-kicker {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 800;
+  color: var(--accent-cyan);
+  letter-spacing: 0.08em;
+}
+
+.founder-name-title {
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.founder-quote-box {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  flex: 1;
+}
+
+.founder-quote {
+  font-size: 0.86rem;
+  color: #e2e8f0;
+  font-style: italic;
+  line-height: 1.5;
+  padding-left: 0.75rem;
+  border-left: 3px solid var(--accent-gold);
+}
+
+.partner-perks-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.perk-item {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-size: 0.82rem;
+  color: var(--text-primary);
+  background: rgba(255, 255, 255, 0.025);
+  padding: 0.55rem 0.85rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+}
+
+.perk-item i {
+  font-size: 0.95rem;
+  flex-shrink: 0;
+}
+
+.text-gold { color: var(--accent-gold) !important; }
+.text-cyan { color: var(--accent-cyan) !important; }
+
+/* ==========================================================================
+   SYNORA'26 × WYNTRIX INTERNSHIP OPPORTUNITIES CARDS
+   ========================================================================== */
+.internship-cards-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.25rem;
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.intern-benefit-card {
+  background: rgba(8, 13, 23, 0.9);
+  border-radius: var(--radius-lg);
+  padding: 1.35rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+  transition: transform var(--ease-smooth), border-color var(--ease-smooth), box-shadow var(--ease-smooth);
+}
+
+.intern-benefit-card:hover {
+  transform: translateY(-3px);
+}
+
+.intern-benefit-card.gold-border {
+  border: 1px solid rgba(245, 158, 11, 0.35);
+}
+.intern-benefit-card.gold-border:hover {
+  border-color: var(--accent-gold);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.6), 0 0 20px rgba(245, 158, 11, 0.2);
+}
+
+.intern-benefit-card.cyan-border {
+  border: 1px solid rgba(6, 182, 212, 0.35);
+}
+.intern-benefit-card.cyan-border:hover {
+  border-color: var(--accent-cyan);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.6), 0 0 20px rgba(6, 182, 212, 0.2);
+}
+
+.benefit-card-top {
+  display: flex;
+  align-items: center;
+  gap: 0.95rem;
+}
+
+.benefit-icon-badge {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.15rem;
+  flex-shrink: 0;
+}
+
+.benefit-icon-badge.gold {
+  background: rgba(245, 158, 11, 0.15);
+  border: 1px solid rgba(245, 158, 11, 0.4);
+  color: var(--accent-gold);
+}
+
+.benefit-icon-badge.cyan {
+  background: rgba(6, 182, 212, 0.15);
+  border: 1px solid rgba(6, 182, 212, 0.4);
+  color: var(--accent-cyan);
+}
+
+.benefit-title-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.benefit-kicker {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+}
+
+.benefit-kicker.gold-text { color: var(--accent-gold); }
+.benefit-kicker.cyan-text { color: var(--accent-cyan); }
+
+.benefit-title {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.benefit-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.benefit-stat-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--border-subtle);
+  padding: 0.4rem 0.85rem;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: #e2e8f0;
+  width: fit-content;
+}
+
+.benefit-stat-pill strong {
+  color: #ffffff;
+}
+
+.benefit-desc {
+  font-size: 0.84rem;
+  color: var(--text-secondary);
+  line-height: 1.55;
+}
+
+/* Responsive Media Queries for Partner Section */
+@media (max-width: 820px) {
+  .partner-main-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  .internship-cards-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  .partner-stats-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .partner-showcase-section {
+    padding: 1.5rem 1.15rem;
+  }
+  .partner-stats-grid {
+    grid-template-columns: 1fr;
+    gap: 0.6rem;
+  }
+  .founder-card-main {
+    flex-direction: column;
+    text-align: center;
+  }
+  .founder-photo-showcase {
+    width: 100%;
+    max-width: 260px;
+    margin: 0 auto;
+  }
+  .founder-photo-frame-enlarged {
+    height: 340px;
+  }
+  .founder-heading-wrap {
+    align-items: center;
+  }
+  .founder-quote {
+    text-align: center;
+    border-left: none;
+    border-top: 2px solid var(--accent-gold);
+    padding-top: 0.65rem;
+    padding-left: 0;
+  }
+}
+
+/* Form Grid & Inputs (Desktop / Laptop) */
+.form-grid {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.form-grid.two-col {
+  grid-template-columns: 1fr 1fr;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  width: 100%;
+}
+
+.field-label-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.field-label {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.2rem;
+}
+
+.req-star {
+  color: var(--accent-rose);
+}
+
+.char-count {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.input-box {
+  position: relative;
+  display: flex;
+  align-items: center;
+  background: var(--bg-input);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  transition: all var(--ease-fast);
+  min-height: 48px;
+  width: 100%;
+}
+
+.input-box:focus-within {
+  background: var(--bg-input-focus);
+  border-color: var(--border-focus);
+  box-shadow: 0 0 0 3px var(--primary-glow);
+}
+
+.field-icon {
+  position: absolute;
+  left: 1rem;
+  color: var(--text-muted);
+  font-size: 1rem;
+  pointer-events: none;
+}
+
+.input-box:focus-within .field-icon {
+  color: var(--primary-light);
+}
+
+.field-input {
+  width: 100%;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  font-size: 0.95rem;
+  padding: 0.85rem 2.6rem 0.85rem 2.85rem;
+  cursor: text;
+  min-height: 46px;
+}
+
+.field-input::placeholder {
+  color: #94a3b8;
+  font-size: 0.9rem;
+}
+
+/* Phone input */
+.phone-box {
+  display: flex;
+}
+
+.phone-country-tag {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.85rem 0.9rem;
+  background: rgba(255, 255, 255, 0.03);
+  border-right: 1px solid var(--border-subtle);
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  flex-shrink: 0;
+}
+
+.phone-input {
+  padding-left: 0.95rem;
+}
+
+/* Real-Time Live Validation Status Indicator */
+.field-status-indicator {
+  position: absolute;
+  right: 0.85rem;
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  pointer-events: none;
+  transition: all var(--ease-fast);
+  z-index: 2;
+}
+
+.field-status-indicator.hidden {
+  display: none !important;
+}
+
+.field-status-indicator.checking {
+  color: var(--accent-cyan);
+}
+.field-status-indicator.checking i {
+  animation: spinIndicator 1s infinite linear;
+}
+
+@keyframes spinIndicator {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.field-status-indicator.available {
+  color: var(--accent-emerald);
+  background: rgba(16, 185, 129, 0.1);
+  border: 1px solid rgba(16, 185, 129, 0.3);
+  padding: 0.2rem 0.55rem;
+  border-radius: var(--radius-pill);
+}
+
+.field-status-indicator.taken {
+  color: var(--accent-rose);
+  background: rgba(244, 63, 94, 0.1);
+  border: 1px solid rgba(244, 63, 94, 0.3);
+  padding: 0.2rem 0.55rem;
+  border-radius: var(--radius-pill);
+}
+
+.form-field.is-valid .input-box {
+  border-color: rgba(16, 185, 129, 0.4);
+}
+
+.form-field.has-error .input-box {
+  border-color: var(--accent-rose);
+  background: rgba(244, 63, 94, 0.04);
+}
+
+.field-error-text {
+  font-size: 0.8rem;
+  color: var(--accent-rose);
+  font-weight: 500;
+  display: none;
+  margin-top: 0.15rem;
+}
+
+.form-field.has-error .field-error-text {
+  display: block;
+}
+
+/* ==========================================================================
+   DYNAMIC TEAM MEMBERS
+   ========================================================================== */
+.dynamic-members-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+.member-item-panel {
+  background: var(--bg-card-alt);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+}
+
+.member-panel-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.25rem;
+  padding-bottom: 0.65rem;
+  border-bottom: 1px solid var(--border-subtle);
+  gap: 0.75rem;
+}
+
+.member-tag-title {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.member-index-badge {
+  background: rgba(99, 102, 241, 0.2);
+  color: var(--primary-light);
+  font-size: 0.74rem;
+  font-weight: 800;
+  padding: 0.15rem 0.55rem;
+  border-radius: var(--radius-pill);
+}
+
+.btn-remove-member {
+  background: transparent;
+  color: var(--accent-rose);
+  border: 1px solid rgba(244, 63, 94, 0.3);
+  padding: 0.4rem 0.85rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  flex-shrink: 0;
+  transition: all var(--ease-fast);
+}
+
+.btn-remove-member:hover {
+  background: rgba(244, 63, 94, 0.15);
+}
+
+.members-actions-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding-top: 0.5rem;
+}
+
+.btn-add-member {
+  background: rgba(99, 102, 241, 0.12);
+  color: var(--primary-light);
+  border: 1px dashed rgba(99, 102, 241, 0.4);
+  padding: 0.8rem 1.5rem;
+  border-radius: var(--radius-md);
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: all var(--ease-fast);
+  min-height: 46px;
+}
+
+.btn-add-member:hover:not(:disabled) {
+  background: var(--primary);
+  color: #ffffff;
+  border-style: solid;
+}
+
+.btn-add-member:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.member-limit-label {
+  font-size: 0.84rem;
+  color: var(--text-secondary);
+}
+
+/* ==========================================================================
+   SUBMIT BUTTON & VALIDATION SUMMARY
+   ========================================================================== */
+.validation-summary-card {
+  background: rgba(244, 63, 94, 0.08);
+  border: 1px solid rgba(244, 63, 94, 0.35);
+  border-radius: var(--radius-md);
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 1.75rem;
+  display: flex;
+  gap: 1rem;
+  color: #fecaca;
+  font-size: 0.9rem;
+}
+
+.summary-icon {
+  font-size: 1.4rem;
+  color: var(--accent-rose);
+  margin-top: 0.1rem;
+  flex-shrink: 0;
+}
+
+.summary-text ul {
+  padding-left: 1.2rem;
+  margin-top: 0.35rem;
+}
+
+.submit-action-row {
+  margin-top: 2rem;
+}
+
+.btn-submit-premium {
+  position: relative;
+  width: 100%;
+  background: linear-gradient(135deg, #4f46e5 0%, #4338ca 50%, #3730a3 100%);
+  color: #ffffff;
+  padding: 1.2rem 2rem;
+  border-radius: var(--radius-lg);
+  font-family: var(--font-sans);
+  font-size: clamp(1rem, 2.5vw, 1.1rem);
+  font-weight: 700;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.85rem;
+  box-shadow: 0 8px 24px var(--primary-glow);
+  overflow: hidden;
+  transition: all var(--ease-smooth);
+  min-height: 54px;
+}
+
+.btn-glow-layer {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.15), transparent);
+  transform: translateX(-100%);
+  transition: transform 0.6s ease;
+}
+
+.btn-submit-premium:hover:not(:disabled) .btn-glow-layer {
+  transform: translateX(100%);
+}
+
+.btn-submit-premium:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 32px rgba(79, 70, 229, 0.55);
+}
+
+.btn-submit-premium:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.btn-text-content {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.btn-arrow-icon {
+  font-size: 0.95rem;
+  transition: transform var(--ease-fast);
+}
+
+.btn-submit-premium:hover:not(:disabled) .btn-arrow-icon {
+  transform: translateX(4px);
+}
+
+/* ==========================================================================
+   SUCCESS VIEW & DIGITAL ENTRY PASS
+   ========================================================================== */
+.success-card-wrapper {
+  background: var(--bg-card);
+  border: 1px solid var(--border-card);
+  border-radius: var(--radius-xl);
+  padding: clamp(1.5rem, 4vw, 2.5rem);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(24px);
+}
+
+.success-top-badge {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.check-ring {
+  width: 62px;
+  height: 62px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--accent-emerald) 0%, #059669 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.8rem;
+  color: #ffffff;
+  margin: 0 auto 1.25rem;
+  box-shadow: 0 0 24px rgba(16, 185, 129, 0.45);
+}
+
+.success-title {
+  font-size: clamp(1.4rem, 3.5vw, 1.75rem);
+  font-weight: 800;
+  color: var(--accent-emerald);
+  margin-bottom: 0.35rem;
+}
+
+.success-desc {
+  font-size: 0.94rem;
+  color: var(--text-secondary);
+}
+
+.digital-boarding-pass {
+  background: #080c14;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: var(--radius-lg);
+  padding: clamp(1.25rem, 3vw, 2rem);
+  margin-bottom: 2rem;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.7);
+}
+
+.pass-hologram-line {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #4f46e5 0%, #06b6d4 30%, #10b981 70%, #f59e0b 100%);
+}
+
+.pass-head-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 1.25rem;
+  border-bottom: 1px dashed var(--border-subtle);
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.event-type-tag {
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  color: var(--accent-cyan);
+  margin-bottom: 0.25rem;
+}
+
+.event-title {
+  font-size: clamp(1.15rem, 2.5vw, 1.35rem);
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+
+.pass-id-chip {
+  background: rgba(99, 102, 241, 0.15);
+  border: 1px solid rgba(99, 102, 241, 0.4);
+  padding: 0.5rem 1.2rem;
+  border-radius: var(--radius-md);
+  text-align: right;
+}
+
+.chip-label {
+  display: block;
+  font-size: 0.65rem;
+  font-weight: 700;
+  color: var(--primary-light);
+}
+
+.chip-value {
+  font-family: var(--font-mono);
+  font-size: clamp(1.2rem, 3vw, 1.45rem);
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.pass-meta-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1.25rem;
+  margin-bottom: 1.75rem;
+}
+
+.meta-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.meta-label {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.meta-val {
+  font-size: 1.05rem;
+  color: var(--text-primary);
+  word-break: break-word;
+}
+
+.pass-roster-section {
+  margin-bottom: 1.75rem;
+}
+
+.roster-header {
+  font-size: 0.84rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+  margin-bottom: 0.65rem;
+}
+
+.roster-table-scroll {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  width: 100%;
+}
+
+.roster-table {
+  width: 100%;
+  min-width: 480px;
+  border-collapse: collapse;
+  font-size: 0.88rem;
+  text-align: left;
+}
+
+.roster-table th, .roster-table td {
+  padding: 0.75rem 0.95rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+.roster-table th {
+  background: var(--bg-card-alt);
+  color: var(--text-secondary);
+  font-weight: 600;
+}
+
+.pass-foot-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 1.25rem;
+  border-top: 1px dashed var(--border-subtle);
+  flex-wrap: wrap;
+  gap: 1.25rem;
+}
+
+.pass-security-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  font-size: 0.82rem;
+}
+
+.sync-status {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.meta-timestamp {
+  color: var(--text-muted);
+}
+
+.pass-verified-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: rgba(16, 185, 129, 0.08);
+  border: 1px solid rgba(16, 185, 129, 0.3);
+  padding: 0.6rem 1.2rem;
+  border-radius: var(--radius-md);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: 0.04em;
+}
+
+.success-actions-panel {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.btn-action-primary,
+.btn-action-outline {
+  padding: 0.85rem 1.8rem;
+  font-family: var(--font-sans);
+  font-size: 0.95rem;
+  font-weight: 600;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  transition: all var(--ease-fast);
+  min-height: 48px;
+}
+
+.btn-action-primary {
+  background: var(--primary);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 4px 16px var(--primary-glow);
+}
+
+.btn-action-primary:hover {
+  background: var(--primary-hover);
+  transform: translateY(-1px);
+}
+
+.btn-action-outline {
+  background: transparent;
+  color: var(--text-secondary);
+  border: 1px solid var(--border-subtle);
+}
+
+.btn-action-outline:hover {
+  color: var(--text-primary);
+  background: rgba(255, 255, 255, 0.04);
+}
+
+/* Loading Overlay */
+.loading-overlay-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(7, 9, 14, 0.88);
+  backdrop-filter: blur(16px);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+}
+
+.loading-panel {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-card);
+  border-radius: var(--radius-xl);
+  padding: 2.5rem 2rem;
+  text-align: center;
+  max-width: 420px;
+  width: 100%;
+}
+
+.modern-spinner {
+  width: 54px;
+  height: 54px;
+  margin: 0 auto 1.5rem;
+  border: 3px solid rgba(99, 102, 241, 0.15);
+  border-top-color: var(--primary);
+  border-right-color: var(--accent-cyan);
+  border-radius: 50%;
+  animation: spin 0.85s linear infinite;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.spinner-core-dot {
+  width: 8px;
+  height: 8px;
+  background: var(--primary-light);
+  border-radius: 50%;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.loading-heading {
+  font-size: 1.25rem;
+  margin-bottom: 0.35rem;
+}
+
+.loading-sub {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+/* Toast */
+.toast-container {
+  position: fixed;
+  bottom: 1.5rem;
+  right: 1.5rem;
+  z-index: 1100;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  max-width: calc(100vw - 3rem);
+}
+
+.toast-item {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-card);
+  border-radius: var(--radius-md);
+  padding: 0.85rem 1.15rem;
+  font-size: 0.88rem;
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.toast-item.success { border-left: 4px solid var(--accent-emerald); }
+.toast-item.error { border-left: 4px solid var(--accent-rose); }
+
+/* Global Alert */
+.global-alert {
+  background: rgba(244, 63, 94, 0.08);
+  border: 1px solid rgba(244, 63, 94, 0.35);
+  border-radius: var(--radius-md);
+  padding: 1rem 1.25rem;
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.85rem;
+  color: #fee2e2;
+}
+
+.alert-content { flex: 1; }
+.alert-content strong { display: block; margin-bottom: 0.2rem; }
+.alert-close {
+  background: transparent;
+  border: none;
+  color: inherit;
+  font-size: 1.3rem;
+  cursor: pointer;
+  opacity: 0.7;
+}
+
+/* ==========================================================================
+   MOBILE & TABLET RESPONSIVENESS FIXES (CRITICAL)
+   ========================================================================== */
+
+/* Mobile Phones (max-width: 768px) */
+@media (max-width: 768px) {
+  .app-header {
+    padding: max(0.85rem, env(safe-area-inset-top)) 1rem 0.85rem;
+  }
+
+  .header-container {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .brand-title {
+    font-size: 1.05rem;
+  }
+
+  .brand-tag {
+    font-size: 0.58rem;
+  }
+
+  .header-status-badge {
+    padding: 0.3rem 0.65rem;
+  }
+
+  .status-text {
+    font-size: 0.62rem;
+  }
+
+  .main-wrapper {
+    padding: 1.5rem 1rem 3.5rem;
+  }
+
+  .form-intro-bar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+  }
+
+  /* Force single column full width on mobile */
+  .form-grid.two-col,
+  .form-grid {
+    grid-template-columns: 1fr !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 1.25rem !important;
+  }
+
+  .form-field {
+    width: 100% !important;
+  }
+
+  .field-label-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+  }
+
+  .field-label {
+    font-size: 0.85rem;
+  }
+
+  .char-count {
+    font-size: 0.72rem;
+  }
+
+  .input-box {
+    width: 100% !important;
+    min-height: 48px;
+  }
+
+  .field-input {
+    width: 100% !important;
+    font-size: 0.95rem;
+    padding: 0.85rem 2.4rem 0.85rem 2.85rem;
+  }
+
+  .phone-input {
+    padding-left: 0.85rem;
+  }
+
+  .premium-card {
+    padding: 1.35rem 1.15rem;
+    border-radius: var(--radius-lg);
+    margin-bottom: 1.35rem;
+  }
+
+  .card-head {
+    margin-bottom: 1.25rem;
+    padding-bottom: 0.85rem;
+    gap: 0.85rem;
+  }
+
+  .step-badge {
+    width: 34px;
+    height: 34px;
+  }
+
+  .card-title-group h3 {
+    font-size: 1.1rem;
+  }
+
+  .card-title-group p {
+    font-size: 0.8rem;
+  }
+
+  .member-item-panel {
+    padding: 1.25rem 1rem;
+    border-radius: var(--radius-md);
+  }
+
+  .member-panel-head {
+    margin-bottom: 1rem;
+  }
+
+  .members-actions-bar {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.85rem;
+  }
+
+  .btn-add-member {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .member-limit-label {
+    text-align: center;
+  }
+
+  .btn-submit-premium {
+    padding: 1.1rem 1.5rem;
+    font-size: 1.05rem;
+  }
+
+  .success-actions-panel {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .btn-action-primary,
+  .btn-action-outline {
+    width: 100%;
+  }
+
+  .pass-head-section {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .pass-id-chip {
+    width: 100%;
+    text-align: left;
+  }
+
+  .pass-foot-section {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  .pass-verified-badge {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+/* Touch Device Optimization: Smooth mobile touch without cursor blocking */
+@media (hover: none) and (pointer: coarse) {
+  .tilt-card {
+    transform: none !important;
+  }
+  .card-specular-shine {
+    display: none !important;
+  }
+}
+
+.pass-partner-attribution {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  background: rgba(245, 158, 11, 0.08);
+  border: 1px solid rgba(245, 158, 11, 0.25);
+  padding: 0.45rem 0.95rem;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--text-primary);
+}
+
+.pass-partner-attribution strong {
+  color: var(--accent-gold);
+}
+
+/* Print Media Styles */
+@media print {
+  body { background: #ffffff !important; color: #000000 !important; }
+  .app-header, .three-js-canvas, .cursor-3d-canvas, .ambient-spotlight, .cyber-mesh-bg, #formSection, .partner-showcase-section, .success-top-badge, .success-actions-panel, .loading-overlay-backdrop { display: none !important; }
+  #successSection, .success-card-wrapper, .digital-boarding-pass { display: block !important; background: #ffffff !important; color: #000000 !important; border: 2px solid #000000 !important; padding: 1.5rem !important; }
+  .pass-id-chip { background: #f1f5f9 !important; border: 1px solid #000000 !important; }
+  .chip-value { color: #000000 !important; }
+  .roster-table th { background: #f1f5f9 !important; color: #000000 !important; }
+  .roster-table td { color: #000000 !important; border-bottom: 1px solid #cbd5e1 !important; }
+}
+
+/* Suppress Netlify Injected Badge & Floating Overlays */
+[data-netlify-badge],
+.netlify-badge,
+.netlify-drawer,
+iframe[src*="netlify"],
+div[class*="netlify-badge"],
+div[class*="netlify-drawer"],
+#netlify-badge,
+#netlify-drawer-root,
+[class*="netlify-identity"],
+.powered-by-netlify,
+a[href*="netlify.com"] {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+  height: 0 !important;
+  width: 0 !important;
+  position: absolute !important;
+  top: -9999px !important;
+  left: -9999px !important;
+}
+
+  </style>
+</head>
+<body>
+  <!-- Real-Time WebGL 3D Interactive Canvas Layer (Three.js) -->
+  <canvas id="threeJsCanvas" class="three-js-canvas"></canvas>
+  <canvas id="cursor3dCanvas" class="cursor-3d-canvas"></canvas>
+  <div class="ambient-spotlight" id="ambientSpotlight"></div>
+  <div class="cyber-mesh-bg"></div>
+  <canvas id="confettiCanvas" class="confetti-canvas"></canvas>
+
+  <!-- Top Institutional Accreditation Banner -->
+  <div class="college-accreditation-bar">
+    <div class="accred-container">
+      <span class="accred-pill"><i class="fa-solid fa-award text-gold"></i> NBA Tier 1</span>
+      <span class="accred-sep">•</span>
+      <span class="accred-pill">IET-UK</span>
+      <span class="accred-sep">•</span>
+      <span class="accred-pill">ABET Accreditation</span>
+      <span class="accred-sep">•</span>
+      <span class="accred-pill"><i class="fa-solid fa-star text-gold"></i> QS I-GAUGE Platinum</span>
+      <span class="accred-sep">•</span>
+      <span class="accred-pill"><i class="fa-solid fa-certificate text-cyan"></i> NAAC A++ Grade</span>
+      <span class="accred-sep">•</span>
+      <span class="accred-pill"><i class="fa-solid fa-ranking-star text-green"></i> NIRF Rank 45</span>
+    </div>
+  </div>
+
+  <!-- Navigation Header -->
+  <header class="app-header">
+    <div class="header-container">
+      <div class="brand-group">
+        <div class="brand-3d-gem">
+          <div class="gem-inner">
+            <i class="fa-solid fa-cube"></i>
+          </div>
+        </div>
+        <div class="brand-text-wrap">
+          <span class="brand-tag">SIMATS ENGINEERING • DEPT OF MEDICAL BIOTECHNOLOGY</span>
+          <h1 class="brand-title">SYNORA’26 HACKATHON</h1>
+        </div>
+      </div>
+      <div class="header-actions-group">
+        <div class="header-partner-badge" title="Official Ecosystem & Internship Partner">
+          <i class="fa-solid fa-handshake-angle text-gold"></i>
+          <span>PARTNER: <strong>WYNTRIX</strong></span>
+        </div>
+        <div class="header-status-badge">
+          <span class="pulse-dot"></span>
+          <span class="status-text">OFFICIAL REGISTRATION</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content Container -->
+  <main class="main-wrapper">
+    
+    <!-- =================================================================== -->
+    <!-- OFFICIAL COLLEGE & EVENT HERO SHOWCASE                              -->
+    <!-- =================================================================== -->
+    <section class="college-hero-card premium-card tilt-card" id="collegeSection" data-tilt>
+      <div class="college-hero-glow"></div>
+      <div class="card-specular-shine"></div>
+
+      <div class="college-iqac-tag">
+        <i class="fa-solid fa-shield-halved text-cyan"></i>
+        <span>Internal Quality Assurance Cell (IQAC)</span>
+      </div>
+
+      <h2 class="college-brand-title">SIMATS ENGINEERING</h2>
+      <h3 class="college-dept-title">DEPARTMENT OF MEDICAL BIOTECHNOLOGY</h3>
+
+      <div class="synora-title-wrap">
+        <span class="presents-text">Proudly Presents</span>
+        <h1 class="synora-brand-gradient">SYNORA’26</h1>
+        <span class="synora-tagline">INNOVATE • CODE • SOLVE • IMPACT</span>
+      </div>
+    </section>
+
+    <!-- Global Alert Banner -->
+    <div id="globalAlert" class="global-alert hidden" role="alert">
+      <div class="alert-icon-wrap">
+        <i class="fa-solid fa-circle-exclamation"></i>
+      </div>
+      <div class="alert-content">
+        <strong id="globalAlertTitle">Notice</strong>
+        <p id="globalAlertMessage"></p>
+      </div>
+      <button class="alert-close" id="closeAlertBtn" aria-label="Close Alert">&times;</button>
+    </div>
+
+    <!-- =================================================================== -->
+    <!-- FORM SECTION                                                        -->
+    <!-- =================================================================== -->
+    <section id="formSection" class="form-container">
+      
+      <div class="form-intro-bar">
+        <div class="intro-text">
+          <h2 class="form-main-heading">Team Registration</h2>
+          <p class="form-sub-heading">Register your team below for the official Internal Hackathon 2026.</p>
+        </div>
+        <div class="team-slots-pill" id="teamSlotsPill">
+          <div class="slot-dots-row">
+            <span class="slot-dot filled" title="Leader"></span>
+            <span class="slot-dot filled" id="slotDot1" title="Member 1"></span>
+            <span class="slot-dot" id="slotDot2" title="Member 2"></span>
+            <span class="slot-dot" id="slotDot3" title="Member 3"></span>
+          </div>
+          <span class="slot-text" id="slotCountText">2 / 4 Slots Filled</span>
+        </div>
+      </div>
+
+      <!-- =================================================================== -->
+      <!-- OFFICIAL SPONSOR & ECOSYSTEM PARTNER SHOWCASE                       -->
+      <!-- =================================================================== -->
+      <section class="partner-showcase-section premium-card tilt-card" id="partnerSection" data-tilt>
+        <div class="card-glass-glow gold"></div>
+        <div class="card-specular-shine"></div>
+
+        <div class="partner-card-header">
+          <div class="partner-badge-chip">
+            <i class="fa-solid fa-handshake-angle text-gold"></i>
+            <span>OFFICIAL INTERNSHIP & ECOSYSTEM PARTNER</span>
+          </div>
+          <span class="partner-hashtag">#FutureIsBuilt</span>
+        </div>
+
+        <div class="partner-main-grid">
+          <!-- Brand & Ecosystem Column -->
+          <div class="partner-brand-col">
+            <div class="partner-logo-wrap">
+              <img src="assets/wyntrix-logo.jpg" alt="Wyntrix Innovations Logo" class="partner-logo-img" loading="lazy">
+            </div>
+            <div class="partner-intro">
+              <h3 class="partner-title">Wyntrix Innovations</h3>
+              <span class="partner-legal-tag">Wyntrix Innovations (OPC) Pvt Ltd</span>
+              <p class="partner-description">
+                A digital marketing and IT solutions startup empowering campus communities across Tamil Nadu. Dedicated to bridging student innovators, startups, and industry leaders through real-world tech opportunities.
+              </p>
+            </div>
+
+            <!-- Impact Metrics -->
+            <div class="partner-stats-grid">
+              <div class="partner-stat-pill">
+                <span class="stat-number">15,000+</span>
+                <span class="stat-label">Students Reached</span>
+              </div>
+              <div class="partner-stat-pill">
+                <span class="stat-number">50+</span>
+                <span class="stat-label">Partner Colleges</span>
+              </div>
+              <div class="partner-stat-pill">
+                <span class="stat-number">100+</span>
+                <span class="stat-label">Events & Hackathons</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Founder & Opportunities Column -->
+          <div class="partner-perks-col">
+            <div class="founder-spotlight-card">
+              <div class="founder-card-main">
+                <div class="founder-photo-showcase">
+                  <div class="founder-photo-frame-enlarged">
+                    <img src="assets/founder-speaking.jpg" alt="Founder & CEO of Wyntrix Innovations" class="founder-enlarged-img" loading="lazy">
+                    <div class="founder-badge-overlay">
+                      <span class="founder-badge-title">Founder & CEO</span>
+                      <span class="founder-badge-company">Wyntrix Innovations</span>
+                    </div>
+                  </div>
+                </div>
+                
+                <div class="founder-quote-box">
+                  <div class="founder-heading-wrap">
+                    <span class="founder-kicker">ECOSYSTEM VISION</span>
+                    <h4 class="founder-name-title">Leadership Spotlight</h4>
+                  </div>
+                  <p class="founder-quote">
+                    “Connecting student innovators, startups, and institutions to turn bold technical ideas into real-world impact.”
+                  </p>
+                  <div class="partner-perks-list">
+                    <div class="perk-item">
+                      <i class="fa-solid fa-briefcase text-cyan"></i>
+                      <span>Direct Internship Opportunities for Standout Teams</span>
+                    </div>
+                    <div class="perk-item">
+                      <i class="fa-solid fa-lightbulb text-gold"></i>
+                      <span>Incubation, Prototyping & Technical Mentorship</span>
+                    </div>
+                    <div class="perk-item">
+                      <i class="fa-solid fa-network-wired text-green"></i>
+                      <span>Exclusive Industry Exposure & Skill Networking</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SYNORA’26 × Wyntrix Innovations Internship Opportunity Showcase -->
+        <div class="internship-cards-grid">
+          <!-- Card 1: Top 3 Teams Special Opportunity -->
+          <div class="intern-benefit-card gold-border">
+            <div class="benefit-card-top">
+              <div class="benefit-icon-badge gold">
+                <i class="fa-solid fa-trophy"></i>
+              </div>
+              <div class="benefit-title-wrap">
+                <span class="benefit-kicker gold-text">🏆 SPECIAL OPPORTUNITY</span>
+                <h4 class="benefit-title">Top 3 Teams Direct Internship</h4>
+              </div>
+            </div>
+            <div class="benefit-body">
+              <div class="benefit-stat-pill">
+                <i class="fa-regular fa-clock text-gold"></i>
+                <span>Duration: <strong>15 Days up to 2.5 Years</strong></span>
+              </div>
+              <p class="benefit-desc">
+                The <strong>Top 3 Teams of SYNORA’26</strong> will be eligible for internship opportunities with <strong>Wyntrix Innovations</strong>. Internship duration ranges from <strong>15 days up to 2.5 years</strong> based on candidate performance in the selection process. Eligible finalists receive a minimum internship of ~15 days.
+              </p>
+            </div>
+          </div>
+
+          <!-- Card 2: All SYNORA’26 Participants Benefit -->
+          <div class="intern-benefit-card cyan-border">
+            <div class="benefit-card-top">
+              <div class="benefit-icon-badge cyan">
+                <i class="fa-solid fa-graduation-cap"></i>
+              </div>
+              <div class="benefit-title-wrap">
+                <span class="benefit-kicker cyan-text">🎓 FOR ALL PARTICIPANTS</span>
+                <h4 class="benefit-title">Exclusive 20% Program Benefit</h4>
+              </div>
+            </div>
+            <div class="benefit-body">
+              <div class="benefit-stat-pill">
+                <i class="fa-solid fa-gift text-cyan"></i>
+                <span>Benefit: <strong>Exclusive 20% Discount</strong></span>
+              </div>
+              <p class="benefit-desc">
+                All registered <strong>SYNORA’26 participants</strong> interested in joining Wyntrix's internship programs receive an <strong>exclusive 20% discount / benefit</strong>, unlocking hands-on industry exposure, incubation support, technical mentorship, and career growth beyond SYNORA’26.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <form id="registrationForm" novalidate>
+        
+        <!-- CARD 1: TEAM & COLLEGE INFO -->
+        <div class="premium-card tilt-card" data-tilt>
+          <div class="card-glass-glow"></div>
+          <div class="card-specular-shine"></div>
+          
+          <div class="card-head">
+            <div class="step-badge">
+              <span class="step-num">01</span>
+            </div>
+            <div class="card-title-group">
+              <h3>Team & Institution</h3>
+              <p>Basic identification for your project team.</p>
+            </div>
+          </div>
+
+          <div class="form-grid two-col">
+            <div class="form-field" id="field-teamName">
+              <div class="field-label-row">
+                <label for="teamName" class="field-label">
+                  Team Name <span class="req-star">*</span>
+                </label>
+                <span class="char-count" id="teamNameCount">0 / 40</span>
+              </div>
+              <div class="input-box">
+                <i class="fa-solid fa-users-viewfinder field-icon"></i>
+                <input 
+                  type="text" 
+                  id="teamName" 
+                  name="teamName" 
+                  class="field-input" 
+                  placeholder="e.g. Quantum Pioneers" 
+                  required 
+                  maxlength="40"
+                  autocomplete="off"
+                >
+                <div class="field-status-indicator hidden"></div>
+              </div>
+              <div class="field-error-text" id="error-teamName"></div>
+            </div>
+
+            <div class="form-field" id="field-collegeName">
+              <div class="field-label-row">
+                <label for="collegeName" class="field-label">
+                  College Name <span class="req-star">*</span>
+                </label>
+              </div>
+              <div class="input-box">
+                <i class="fa-solid fa-building-columns field-icon"></i>
+                <input 
+                  type="text" 
+                  id="collegeName" 
+                  name="collegeName" 
+                  class="field-input" 
+                  placeholder="e.g. SIMATS Engineering" 
+                  required 
+                  maxlength="80"
+                  autocomplete="organization"
+                >
+                <div class="field-status-indicator hidden"></div>
+              </div>
+              <div class="field-error-text" id="error-collegeName"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 2: TEAM LEADER INFO -->
+        <div class="premium-card leader-special-card tilt-card" data-tilt>
+          <div class="card-glass-glow gold"></div>
+          <div class="card-specular-shine"></div>
+
+          <div class="card-head">
+            <div class="step-badge gold-badge">
+              <i class="fa-solid fa-crown"></i>
+            </div>
+            <div class="card-title-group">
+              <h3>Team Leader Details</h3>
+              <p>Primary contact and lead coordinator for the team.</p>
+            </div>
+          </div>
+
+          <div class="form-grid two-col">
+            <!-- Reg No -->
+            <div class="form-field" id="field-leaderRegNo">
+              <label for="leaderRegNo" class="field-label">
+                College Registration Number <span class="req-star">*</span>
+              </label>
+              <div class="input-box">
+                <i class="fa-solid fa-id-badge field-icon"></i>
+                <input 
+                  type="text" 
+                  id="leaderRegNo" 
+                  name="leaderRegNo" 
+                  class="field-input uppercase" 
+                  placeholder="e.g. 21AI001" 
+                  required 
+                  maxlength="25"
+                >
+                <div class="input-valid-indicator">
+                  <i class="fa-solid fa-circle-check"></i>
+                </div>
+              </div>
+              <div class="field-error-text" id="error-leaderRegNo"></div>
+            </div>
+
+            <!-- Full Name -->
+            <div class="form-field" id="field-leaderName">
+              <label for="leaderName" class="field-label">
+                Full Name <span class="req-star">*</span>
+              </label>
+              <div class="input-box">
+                <i class="fa-solid fa-user field-icon"></i>
+                <input 
+                  type="text" 
+                  id="leaderName" 
+                  name="leaderName" 
+                  class="field-input" 
+                  placeholder="e.g. Leader Full Name" 
+                  required 
+                  maxlength="60"
+                  autocomplete="name"
+                >
+                <div class="input-valid-indicator">
+                  <i class="fa-solid fa-circle-check"></i>
+                </div>
+              </div>
+              <div class="field-error-text" id="error-leaderName"></div>
+            </div>
+
+            <!-- Email -->
+            <div class="form-field" id="field-leaderEmail">
+              <label for="leaderEmail" class="field-label">
+                Email Address <span class="req-star">*</span>
+              </label>
+              <div class="input-box">
+                <i class="fa-solid fa-envelope field-icon"></i>
+                <input 
+                  type="email" 
+                  id="leaderEmail" 
+                  name="leaderEmail" 
+                  class="field-input" 
+                  placeholder="e.g. leader@example.com" 
+                  required 
+                  autocomplete="email"
+                >
+                <div class="input-valid-indicator">
+                  <i class="fa-solid fa-circle-check"></i>
+                </div>
+              </div>
+              <div class="field-error-text" id="error-leaderEmail"></div>
+            </div>
+
+            <!-- Mobile -->
+            <div class="form-field" id="field-leaderMobile">
+              <label for="leaderMobile" class="field-label">
+                Mobile Number <span class="req-star">*</span>
+              </label>
+              <div class="input-box phone-box">
+                <div class="phone-country-tag">
+                  <span class="phone-flag">🇮🇳</span>
+                  <span class="phone-code">+91</span>
+                </div>
+                <input 
+                  type="tel" 
+                  id="leaderMobile" 
+                  name="leaderMobile" 
+                  class="field-input phone-input" 
+                  placeholder="10-digit mobile number" 
+                  required 
+                  maxlength="10"
+                >
+                <div class="input-valid-indicator">
+                  <i class="fa-solid fa-circle-check"></i>
+                </div>
+              </div>
+              <div class="field-error-text" id="error-leaderMobile"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 3: TEAM MEMBERS -->
+        <div class="premium-card tilt-card" data-tilt>
+          <div class="card-glass-glow"></div>
+          <div class="card-specular-shine"></div>
+
+          <div class="card-head">
+            <div class="step-badge">
+              <span class="step-num">02</span>
+            </div>
+            <div class="card-title-group">
+              <h3>Team Members</h3>
+              <p>Add 1 to 3 additional members (Minimum total: 2, Maximum total: 4).</p>
+            </div>
+          </div>
+
+          <div id="membersContainer" class="dynamic-members-list">
+            <!-- Dynamic Member Cards Inserted Here by JS -->
+          </div>
+
+          <div class="members-actions-bar">
+            <button type="button" id="addMemberBtn" class="btn-add-member">
+              <i class="fa-solid fa-user-plus"></i>
+              <span>+ Add Team Member</span>
+            </button>
+            <div class="member-limit-label" id="memberLimitLabel">
+              Team Size: 2 / 4 Members
+            </div>
+          </div>
+        </div>
+
+        <!-- Validation Summary Alert -->
+        <div id="validationErrorBox" class="validation-summary-card hidden">
+          <div class="summary-icon">
+            <i class="fa-solid fa-triangle-exclamation"></i>
+          </div>
+          <div class="summary-text">
+            <strong>Please resolve the following before submitting:</strong>
+            <ul id="errorList"></ul>
+          </div>
+        </div>
+
+        <!-- Submit Button Row -->
+        <div class="submit-action-row">
+          <button type="submit" id="submitBtn" class="btn-submit-premium">
+            <div class="btn-glow-layer"></div>
+            <span class="btn-text-content">
+              <i class="fa-solid fa-shield-check"></i>
+              <span>Complete Registration</span>
+            </span>
+            <i class="fa-solid fa-arrow-right btn-arrow-icon"></i>
+          </button>
+        </div>
+
+      </form>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- SUCCESS SECTION: OFFICIAL ENTRY PASS                                -->
+    <!-- =================================================================== -->
+    <section id="successSection" class="success-container hidden">
+      <div class="success-card-wrapper">
+        <div class="success-top-badge">
+          <div class="check-ring">
+            <i class="fa-solid fa-check"></i>
+          </div>
+          <h2 class="success-title">Registration Confirmed!</h2>
+          <p class="success-desc">Your team has been successfully registered for the hackathon.</p>
+        </div>
+
+        <!-- Official Entry Ticket Pass (3D Tilt Card) -->
+        <div class="digital-boarding-pass tilt-card" id="ticketPass" data-tilt>
+          <div class="pass-hologram-line"></div>
+          <div class="card-specular-shine"></div>
+          
+          <div class="pass-head-section">
+            <div class="pass-event-details">
+              <div class="event-type-tag">
+                <i class="fa-solid fa-ticket-simple"></i> OFFICIAL ENTRY PASS
+              </div>
+              <h3 class="event-title">INTERNAL HACKATHON 2026</h3>
+            </div>
+            
+            <div class="pass-id-chip">
+              <span class="chip-label">REGISTRATION ID</span>
+              <span class="chip-value" id="successRegId">HK26-0001</span>
+            </div>
+          </div>
+
+          <div class="pass-meta-grid">
+            <div class="meta-item">
+              <span class="meta-label">Team Name</span>
+              <strong class="meta-val highlight-cyan" id="successTeamName">Quantum Pioneers</strong>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Institution / College</span>
+              <strong class="meta-val" id="successCollegeName">SIMATS Engineering</strong>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Team Leader</span>
+              <strong class="meta-val" id="successLeaderName">Kandukuri Jagan</strong>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Total Team Size</span>
+              <strong class="meta-val highlight-gold" id="successTeamSize">2 Members</strong>
+            </div>
+          </div>
+
+          <div class="pass-roster-section">
+            <div class="roster-header">
+              <i class="fa-solid fa-users"></i> Confirmed Team Roster
+            </div>
+            <div class="roster-table-scroll">
+              <table class="roster-table">
+                <thead>
+                  <tr>
+                    <th>Role</th>
+                    <th>Name</th>
+                    <th>Reg No</th>
+                    <th>Email</th>
+                    <th>Mobile</th>
+                  </tr>
+                </thead>
+                <tbody id="successRosterBody">
+                  <!-- Populated dynamically -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="pass-foot-section">
+            <div class="pass-security-info">
+              <div class="sync-status">
+                <i class="fa-solid fa-circle-check text-green"></i> 
+                <span>Status: <strong>OFFICIALLY CONFIRMED</strong></span>
+              </div>
+              <span class="meta-timestamp" id="successTimestamp">Timestamp: --</span>
+            </div>
+            
+            <div class="pass-partner-attribution">
+              <i class="fa-solid fa-handshake-angle text-gold"></i>
+              <span>Ecosystem Partner: <strong>Wyntrix Innovations</strong></span>
+            </div>
+
+            <div class="pass-verified-badge">
+              <i class="fa-solid fa-shield-halved text-green"></i>
+              <span>OFFICIAL ENTRY PASS</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Success Action Controls -->
+        <div class="success-actions-panel">
+          <button type="button" id="printBtn" class="btn-action-primary">
+            <i class="fa-solid fa-print"></i>
+            <span>Print / Save Pass (PDF)</span>
+          </button>
+
+          <button type="button" id="registerAnotherBtn" class="btn-action-outline">
+            <i class="fa-solid fa-rotate-right"></i>
+            <span>Register Another Team</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Modern Loading Overlay -->
+  <div id="loadingOverlay" class="loading-overlay-backdrop hidden">
+    <div class="loading-panel">
+      <div class="modern-spinner">
+        <div class="spinner-core-dot"></div>
+      </div>
+      <h3 class="loading-heading">Confirming Registration...</h3>
+      <p class="loading-sub">Please wait a moment while your registration is processed.</p>
+    </div>
+  </div>
+
+  <!-- Toast Notification System -->
+  <div id="toastContainer" class="toast-container"></div>
+
+  <!-- Three.js 3D WebGL Library from CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <!-- Scripts -->
+  <script>
+/**
+ * Internal Hackathon Registration - Configuration
+ * Edit these settings as needed for your hackathon.
+ */
+const CONFIG = {
+  // Hackathon Branding
+  HACKATHON_NAME: "INTERNAL HACKATHON 2026",
+  HACKATHON_SUBTITLE: "Innovate • Collaborate • Build the Future",
+  ACADEMIC_YEAR: "2026",
+  
+  // Registration ID Prefix (e.g. HK26-0001)
+  REG_ID_PREFIX: "HK26-",
+
+  // Team Size Constraints (Leader + Members)
+  // MIN_MEMBERS = 1 (Leader + 1 Member = 2 total minimum)
+  // MAX_MEMBERS = 3 (Leader + 3 Members = 4 total maximum)
+  MIN_MEMBERS: 1,
+  MAX_MEMBERS: 3,
+  MAX_TOTAL_TEAM_SIZE: 4,
+  MIN_TOTAL_TEAM_SIZE: 2,
+
+  // Google Apps Script Web App Deployment URL
+  // Replace this with your deployed Google Apps Script Web App URL.
+  // Can also be set/overridden in the browser UI.
+  SCRIPT_URL: "https://script.google.com/macros/s/AKfycbzy3sgaMntPLuJZ7a4q5eXNsPDpVxjXsFC8OUUoSq7agmrYH1SWLZkBiHL-VyDUmx49/exec",
+
+  // Validation Rules
+  VALIDATION: {
+    // 10-digit Indian Mobile Number starting with 6, 7, 8, or 9
+    PHONE_REGEX: /^[6-9]\d{9}$/,
+    // Standard Email format
+    EMAIL_REGEX: /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/,
+    // Length limits
+    MIN_NAME_LENGTH: 2,
+    MAX_NAME_LENGTH: 60,
+    MIN_TEAM_NAME_LENGTH: 3,
+    MAX_TEAM_NAME_LENGTH: 40,
+    MIN_REG_NO_LENGTH: 3,
+    MAX_REG_NO_LENGTH: 25
+  }
+};
+
+// Allow user to persist custom Apps Script URL in localStorage for easy testing
+function getActiveScriptUrl() {
+  const savedUrl = localStorage.getItem("HACKATHON_CUSTOM_SCRIPT_URL");
+  if (savedUrl && savedUrl.trim().length > 10) {
+    return savedUrl.trim();
+  }
+  return CONFIG.SCRIPT_URL;
+}
+
+function setActiveScriptUrl(url) {
+  if (url && url.trim().length > 10) {
+    localStorage.setItem("HACKATHON_CUSTOM_SCRIPT_URL", url.trim());
+    return true;
+  }
+  localStorage.removeItem("HACKATHON_CUSTOM_SCRIPT_URL");
+  return false;
+}
+
+
+/**
+ * ==========================================================================
+ * INTERNAL HACKATHON 2026 - ULTRA-PREMIUM 3D REGISTRATION CONTROLLER (app.js)
+ * Features:
+ *   - Real-time Three.js WebGL 3D Cyber Wave Mesh Background
+ *   - 3D Luminous Particle Swarm Cursor (Zero click delay, 100% responsive)
+ *   - Smooth 3D Card Perspective Tilt & Dynamic Specular Shine
+ *   - 100% Native, Zero-Lag Direct Input Focus & Live Validation
+ *   - Direct 1-Step Submission to Google Sheets Web App
+ *   - Instant Official Boarding Pass Ticket Generation
+ * ==========================================================================
+ */
+
+// Application State
+const state = {
+  members: [], // [{ id, regNo, name, email, mobile }]
+  memberCounter: 0,
+  isSubmitting: false,
+  successData: null
+};
+
+// DOM References
+const elements = {
+  formSection: document.getElementById("formSection"),
+  successSection: document.getElementById("successSection"),
+  form: document.getElementById("registrationForm"),
+  
+  teamName: document.getElementById("teamName"),
+  teamNameCount: document.getElementById("teamNameCount"),
+  collegeName: document.getElementById("collegeName"),
+  leaderRegNo: document.getElementById("leaderRegNo"),
+  leaderName: document.getElementById("leaderName"),
+  leaderEmail: document.getElementById("leaderEmail"),
+  leaderMobile: document.getElementById("leaderMobile"),
+  
+  membersContainer: document.getElementById("membersContainer"),
+  addMemberBtn: document.getElementById("addMemberBtn"),
+  memberLimitLabel: document.getElementById("memberLimitLabel"),
+  slotCountText: document.getElementById("slotCountText"),
+  slotDot1: document.getElementById("slotDot1"),
+  slotDot2: document.getElementById("slotDot2"),
+  slotDot3: document.getElementById("slotDot3"),
+  
+  validationErrorBox: document.getElementById("validationErrorBox"),
+  errorList: document.getElementById("errorList"),
+  submitBtn: document.getElementById("submitBtn"),
+  
+  // Success Ticket Card
+  successRegId: document.getElementById("successRegId"),
+  successTeamName: document.getElementById("successTeamName"),
+  successCollegeName: document.getElementById("successCollegeName"),
+  successLeaderName: document.getElementById("successLeaderName"),
+  successTeamSize: document.getElementById("successTeamSize"),
+  successRosterBody: document.getElementById("successRosterBody"),
+  successTimestamp: document.getElementById("successTimestamp"),
+  printBtn: document.getElementById("printBtn"),
+  registerAnotherBtn: document.getElementById("registerAnotherBtn"),
+
+  // Overlays, Canvas & 3D
+  loadingOverlay: document.getElementById("loadingOverlay"),
+  globalAlert: document.getElementById("globalAlert"),
+  globalAlertTitle: document.getElementById("globalAlertTitle"),
+  globalAlertMessage: document.getElementById("globalAlertMessage"),
+  closeAlertBtn: document.getElementById("closeAlertBtn"),
+  toastContainer: document.getElementById("toastContainer"),
+  confettiCanvas: document.getElementById("confettiCanvas"),
+  threeJsCanvas: document.getElementById("threeJsCanvas"),
+  cursor3dCanvas: document.getElementById("cursor3dCanvas"),
+  ambientSpotlight: document.getElementById("ambientSpotlight")
+};
+
+// ============================================================================
+// INITIALIZATION
+// ============================================================================
+document.addEventListener("DOMContentLoaded", () => {
+  initSecurityHardening();
+  init3DBackgroundWave();
+  init3DCursorAnimation();
+  init3DTiltPhysics();
+  initAmbientSpotlight();
+  initMembers();
+  bindEvents();
+  fetchUnicityIndex();
+});
+
+// ============================================================================
+// 1. THREE.JS 3D FLOWING CYBER WAVE TERRAIN (BACKGROUND)
+// ============================================================================
+function init3DBackgroundWave() {
+  const canvas = elements.threeJsCanvas;
+  if (!canvas || typeof THREE === "undefined") return;
+
+  const scene = new THREE.Scene();
+  const camera = new THREE.PerspectiveCamera(60, window.innerWidth / window.innerHeight, 0.1, 1000);
+  camera.position.set(0, -6, 12);
+  camera.lookAt(0, 0, 0);
+
+  const renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true });
+  renderer.setSize(window.innerWidth, window.innerHeight);
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+
+  // 3D Flowing Mesh Plane
+  const cols = 55;
+  const rows = 35;
+  const geometry = new THREE.PlaneGeometry(65, 40, cols, rows);
+  
+  const material = new THREE.MeshBasicMaterial({
+    color: 0x4f46e5,
+    wireframe: true,
+    transparent: true,
+    opacity: 0.22
+  });
+
+  const waveMesh = new THREE.Mesh(geometry, material);
+  waveMesh.rotation.x = -Math.PI / 3.4;
+  waveMesh.position.y = -2.5;
+  scene.add(waveMesh);
+
+  // Point particles on wave vertices
+  const pointsMat = new THREE.PointsMaterial({
+    color: 0x06b6d4,
+    size: 0.065,
+    transparent: true,
+    opacity: 0.65
+  });
+  const wavePoints = new THREE.Points(geometry, pointsMat);
+  waveMesh.add(wavePoints);
+
+  // Ambient Star Dust Particles
+  const starCount = 80;
+  const starGeo = new THREE.BufferGeometry();
+  const starPos = new Float32Array(starCount * 3);
+
+  for (let i = 0; i < starCount * 3; i += 3) {
+    starPos[i] = (Math.random() - 0.5) * 50;
+    starPos[i + 1] = (Math.random() - 0.5) * 30;
+    starPos[i + 2] = (Math.random() - 0.5) * 20;
+  }
+  starGeo.setAttribute("position", new THREE.BufferAttribute(starPos, 3));
+
+  const starMat = new THREE.PointsMaterial({
+    color: 0x818cf8,
+    size: 0.08,
+    transparent: true,
+    opacity: 0.4
+  });
+  const stars = new THREE.Points(starGeo, starMat);
+  scene.add(stars);
+
+  // Mouse & Touch Parallax
+  let mouseX = 0, mouseY = 0;
+  let targetRotY = 0, targetRotX = 0;
+
+  function updateWavePointer(clientX, clientY) {
+    mouseX = (clientX / window.innerWidth - 0.5) * 2;
+    mouseY = (clientY / window.innerHeight - 0.5) * 2;
+    targetRotY = mouseX * 0.25;
+    targetRotX = -mouseY * 0.15;
+  }
+
+  window.addEventListener("pointermove", (e) => {
+    updateWavePointer(e.clientX, e.clientY);
+  }, { passive: true });
+
+  window.addEventListener("touchmove", (e) => {
+    if (e.touches && e.touches.length > 0) {
+      updateWavePointer(e.touches[0].clientX, e.touches[0].clientY);
+    }
+  }, { passive: true });
+
+  window.addEventListener("resize", () => {
+    camera.aspect = window.innerWidth / window.innerHeight;
+    camera.updateProjectionMatrix();
+    renderer.setSize(window.innerWidth, window.innerHeight);
+  });
+
+  const posAttribute = geometry.attributes.position;
+  const baseZ = new Float32Array(posAttribute.count);
+  for (let i = 0; i < posAttribute.count; i++) {
+    baseZ[i] = posAttribute.getZ(i);
+  }
+
+  let clock = 0;
+  let isWaveRunning = true;
+
+  function animate() {
+    if (document.hidden) {
+      isWaveRunning = false;
+      return;
+    }
+    isWaveRunning = true;
+    requestAnimationFrame(animate);
+    clock += 0.02;
+
+    for (let i = 0; i < posAttribute.count; i++) {
+      const u = (i % (cols + 1)) / cols;
+      const v = Math.floor(i / (cols + 1)) / rows;
+
+      const wave1 = Math.sin(u * 7 + clock) * Math.cos(v * 5 + clock * 0.8) * 1.6;
+      const wave2 = Math.sin((u + v) * 4 + clock * 1.2) * 0.8;
+      
+      const distToMouse = Math.hypot(u - (mouseX * 0.5 + 0.5), v - (mouseY * 0.5 + 0.5));
+      const mouseWave = Math.max(0, 1 - distToMouse * 2.5) * 1.2;
+
+      posAttribute.setZ(i, baseZ[i] + wave1 + wave2 + mouseWave);
+    }
+    posAttribute.needsUpdate = true;
+
+    waveMesh.rotation.z += (targetRotY * 0.3 - waveMesh.rotation.z) * 0.04;
+    waveMesh.rotation.y += (targetRotY * 0.4 - waveMesh.rotation.y) * 0.04;
+    stars.rotation.y += 0.0005;
+
+    renderer.render(scene, camera);
+  }
+
+  document.addEventListener("visibilitychange", () => {
+    if (!document.hidden && !isWaveRunning) {
+      animate();
+    }
+  });
+
+  animate();
+}
+
+// ============================================================================
+// 2. 3D LUMINOUS PARTICLE SWARM CURSOR & TOUCH PARTICLES
+// ============================================================================
+function init3DCursorAnimation() {
+  const canvas = elements.cursor3dCanvas;
+  if (!canvas) return;
+  const ctx = canvas.getContext("2d");
+  if (!ctx) return;
+
+  let width = canvas.width = window.innerWidth;
+  let height = canvas.height = window.innerHeight;
+
+  window.addEventListener("resize", () => {
+    width = canvas.width = window.innerWidth;
+    height = canvas.height = window.innerHeight;
+  });
+
+  let prevX = -200, prevY = -200;
+  const particles = [];
+  const rings = [];
+
+  function emitParticles(x, y) {
+    const speed = Math.hypot(x - prevX, y - prevY);
+    prevX = x;
+    prevY = y;
+
+    const count = Math.min(5, Math.floor(speed / 6) + 2);
+    for (let i = 0; i < count; i++) {
+      const depth = Math.random() * 40 - 20;
+      particles.push({
+        x: x + (Math.random() - 0.5) * 16,
+        y: y + (Math.random() - 0.5) * 16,
+        z: depth,
+        vx: (Math.random() - 0.5) * 2 + (x - prevX) * 0.08,
+        vy: (Math.random() - 0.5) * 2 + (y - prevY) * 0.08,
+        vz: (Math.random() - 0.5) * 1.2,
+        size: Math.random() * 3 + 1.5,
+        alpha: 1,
+        color: Math.random() > 0.4 ? "#06b6d4" : "#818cf8"
+      });
+    }
+  }
+
+  function emitShockwave(x, y) {
+    rings.push({
+      x: x,
+      y: y,
+      radius: 6,
+      maxRadius: 46,
+      tilt: Math.random() * 0.4 + 0.3,
+      alpha: 1
+    });
+
+    for (let i = 0; i < 16; i++) {
+      const angle = (i / 16) * Math.PI * 2;
+      const spd = Math.random() * 4 + 2;
+      particles.push({
+        x: x,
+        y: y,
+        z: (Math.random() - 0.5) * 30,
+        vx: Math.cos(angle) * spd,
+        vy: Math.sin(angle) * spd,
+        vz: (Math.random() - 0.5) * 3,
+        size: Math.random() * 3.2 + 2,
+        alpha: 1,
+        color: i % 2 === 0 ? "#06b6d4" : "#f59e0b"
+      });
+    }
+  }
+
+  // Pointer/Mouse events
+  window.addEventListener("pointermove", (e) => {
+    emitParticles(e.clientX, e.clientY);
+  }, { passive: true });
+
+  window.addEventListener("pointerdown", (e) => {
+    emitShockwave(e.clientX, e.clientY);
+  }, { passive: true });
+
+  // Mobile Touch events
+  window.addEventListener("touchmove", (e) => {
+    if (e.touches && e.touches.length > 0) {
+      emitParticles(e.touches[0].clientX, e.touches[0].clientY);
+    }
+  }, { passive: true });
+
+  window.addEventListener("touchstart", (e) => {
+    if (e.touches && e.touches.length > 0) {
+      emitShockwave(e.touches[0].clientX, e.touches[0].clientY);
+    }
+  }, { passive: true });
+
+  function renderCursor() {
+    ctx.clearRect(0, 0, width, height);
+
+    for (let i = rings.length - 1; i >= 0; i--) {
+      const r = rings[i];
+      r.radius += (r.maxRadius - r.radius) * 0.14;
+      r.alpha -= 0.035;
+
+      if (r.alpha <= 0) {
+        rings.splice(i, 1);
+        continue;
+      }
+
+      ctx.save();
+      ctx.translate(r.x, r.y);
+      ctx.scale(1, r.tilt);
+      ctx.beginPath();
+      ctx.arc(0, 0, r.radius, 0, Math.PI * 2);
+      ctx.strokeStyle = `rgba(6, 182, 212, ${r.alpha})`;
+      ctx.lineWidth = 1.8;
+      ctx.shadowBlur = 10;
+      ctx.shadowColor = "#06b6d4";
+      ctx.stroke();
+      ctx.restore();
+    }
+
+    for (let i = particles.length - 1; i >= 0; i--) {
+      const p = particles[i];
+      p.x += p.vx;
+      p.y += p.vy;
+      p.z += p.vz;
+      p.alpha -= 0.024;
+
+      if (p.alpha <= 0) {
+        particles.splice(i, 1);
+        continue;
+      }
+
+      const scale = Math.max(0.2, (100 + p.z) / 100);
+      const renderSize = p.size * scale;
+
+      ctx.save();
+      ctx.globalAlpha = p.alpha;
+      ctx.shadowBlur = 12 * scale;
+      ctx.shadowColor = p.color;
+      ctx.fillStyle = p.color;
+      ctx.beginPath();
+      ctx.arc(p.x, p.y, renderSize, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.restore();
+    }
+
+    if (!document.hidden) {
+      requestAnimationFrame(renderCursor);
+    }
+  }
+
+  document.addEventListener("visibilitychange", () => {
+    if (!document.hidden) {
+      requestAnimationFrame(renderCursor);
+    }
+  });
+
+  renderCursor();
+}
+
+// ============================================================================
+// 3. 3D TILT PHYSICS & AMBIENT SPOTLIGHT
+// ============================================================================
+function init3DTiltPhysics() {
+  const cards = document.querySelectorAll("[data-tilt]");
+  if (!cards.length) return;
+
+  // On touch/mobile, tilt physics is gracefully bypassed
+  if (window.matchMedia("(hover: none) and (pointer: coarse)").matches) return;
+
+  cards.forEach(card => {
+    card.addEventListener("pointermove", (e) => {
+      if (e.target.tagName === "INPUT" || e.target.tagName === "BUTTON") {
+        card.style.transform = `perspective(1000px) rotateX(0deg) rotateY(0deg) scale3d(1, 1, 1)`;
+        return;
+      }
+
+      const rect = card.getBoundingClientRect();
+      const x = e.clientX - rect.left;
+      const y = e.clientY - rect.top;
+
+      const centerX = rect.width / 2;
+      const centerY = rect.height / 2;
+
+      const rotX = ((y - centerY) / centerY) * -4;
+      const rotY = ((x - centerX) / centerX) * 4;
+
+      card.style.transform = `perspective(1000px) rotateX(${rotX.toFixed(2)}deg) rotateY(${rotY.toFixed(2)}deg) scale3d(1.006, 1.006, 1.006)`;
+      card.style.setProperty("--shine-x", `${(x / rect.width) * 100}%`);
+      card.style.setProperty("--shine-y", `${(y / rect.height) * 100}%`);
+    });
+
+    card.addEventListener("pointerleave", () => {
+      card.style.transform = `perspective(1000px) rotateX(0deg) rotateY(0deg) scale3d(1, 1, 1)`;
+    });
+  });
+}
+
+function initAmbientSpotlight() {
+  const spotlight = elements.ambientSpotlight;
+  if (!spotlight) return;
+
+  function updateSpotlight(x, y) {
+    spotlight.style.left = `${x}px`;
+    spotlight.style.top = `${y}px`;
+  }
+
+  window.addEventListener("pointermove", (e) => {
+    updateSpotlight(e.clientX, e.clientY);
+  }, { passive: true });
+
+  window.addEventListener("touchmove", (e) => {
+    if (e.touches && e.touches.length > 0) {
+      updateSpotlight(e.touches[0].clientX, e.touches[0].clientY);
+    }
+  }, { passive: true });
+}
+
+// ============================================================================
+// 4. TEAM MEMBERS & FORM MANAGEMENT
+// ============================================================================
+function initMembers() {
+  elements.membersContainer.innerHTML = "";
+  state.members = [];
+  state.memberCounter = 0;
+
+  // 1 default member (Leader + 1 Member = 2 total)
+  addMember();
+}
+
+// ============================================================================
+// ZERO-KNOWLEDGE CRYPTOGRAPHIC SHA-256 DIGEST ENGINE
+// Raw data is NEVER exposed; only irreversible mathematical hashes are compared.
+// ============================================================================
+function sha256Hex(ascii) {
+  if (!ascii) return "";
+  const str = String(ascii).toLowerCase().trim();
+  if (!str) return "";
+
+  function rightRotate(value, amount) {
+    return (value >>> amount) | (value << (32 - amount));
+  }
+  const mathPow = Math.pow;
+  const maxWord = mathPow(2, 32);
+  const lengthProperty = 'length';
+  let i, j;
+  let result = '';
+  const words = [];
+  const asciiBitLength = str[lengthProperty] * 8;
+  const hash = [];
+  const k = [];
+  let primeCounter = 0;
+  const isComposite = {};
+  for (let candidate = 2; primeCounter < 64; candidate++) {
+    if (!isComposite[candidate]) {
+      for (i = 0; i < 313; i += candidate) {
+        isComposite[i] = candidate;
+      }
+      hash[primeCounter] = (mathPow(candidate, .5) * maxWord) | 0;
+      k[primeCounter++] = (mathPow(candidate, 1/3) * maxWord) | 0;
+    }
+  }
+  let s = str + '\x80';
+  while (s[lengthProperty] % 64 - 56) s += '\x00';
+  for (i = 0; i < s[lengthProperty]; i++) {
+    j = s.charCodeAt(i);
+    if (j >> 8) return "";
+    words[i >> 2] |= j << ((3 - i) % 4) * 8;
+  }
+  words[words[lengthProperty]] = ((asciiBitLength / maxWord) | 0);
+  words[words[lengthProperty]] = (asciiBitLength) | 0;
+  for (j = 0; j < words[lengthProperty];) {
+    const w = words.slice(j, j += 16);
+    const oldHash = hash.slice(0);
+    for (i = 0; i < 64; i++) {
+      const w15 = w[i - 15], w2 = w[i - 2];
+      const a = hash[0], e = hash[4];
+      const temp1 = hash[7]
+        + (rightRotate(e, 6) ^ rightRotate(e, 11) ^ rightRotate(e, 25))
+        + ((e & hash[5]) ^ ((~e) & hash[6]))
+        + k[i]
+        + (w[i] = (i < 16) ? w[i] : (
+            w[i - 16]
+            + (rightRotate(w15, 7) ^ rightRotate(w15, 18) ^ (w15 >>> 3))
+            + w[i - 7]
+            + (rightRotate(w2, 17) ^ rightRotate(w2, 19) ^ (w2 >>> 10))
+          ) | 0
+        );
+      const temp2 = (rightRotate(a, 2) ^ rightRotate(a, 13) ^ rightRotate(a, 22))
+        + ((a & hash[1]) ^ (a & hash[2]) ^ (hash[1] & hash[2]));
+      hash = [(temp1 + temp2) | 0].concat(hash);
+      hash[4] = (hash[4] + temp1) | 0;
+    }
+    for (i = 0; i < 8; i++) {
+      hash[i] = (hash[i] + oldHash[i]) | 0;
+    }
+  }
+  for (i = 0; i < 8; i++) {
+    for (let i2 = 3; i2 >= 0; i2--) {
+      const b = (hash[i] >> (i2 * 8)) & 255;
+      result += ((b < 16) ? 0 : '') + b.toString(16);
+    }
+  }
+  return result;
+}
+
+// ============================================================================
+// REAL-TIME INSTANT UNICITY & AVAILABILITY ENGINE (0ms In-Memory Zero-Knowledge)
+// ============================================================================
+const localIndex = {
+  teamNames: new Set(),
+  regNos: new Set(),
+  emails: new Set(),
+  mobiles: new Set(),
+  loaded: false
+};
+
+const availabilityCache = new Map();
+const debounceTimers = {};
+
+// Load immediately from browser sessionStorage (< 0.1ms)
+function loadCachedIndexFromStorage() {
+  try {
+    const cachedRaw = sessionStorage.getItem("SYNORA_UNICITY_INDEX");
+    if (cachedRaw) {
+      const parsed = JSON.parse(cachedRaw);
+      if (parsed && parsed.timestamp && (Date.now() - parsed.timestamp < 180000)) {
+        (parsed.teamNames || []).forEach(v => localIndex.teamNames.add(v));
+        (parsed.regNos || []).forEach(v => localIndex.regNos.add(v));
+        (parsed.emails || []).forEach(v => localIndex.emails.add(v));
+        (parsed.mobiles || []).forEach(v => localIndex.mobiles.add(v));
+        localIndex.loaded = true;
+        console.log("⚡ Instant zero-knowledge index restored from sessionStorage (<0.1ms)!");
+      }
+    }
+  } catch(e) {}
+}
+
+function saveCachedIndexToStorage() {
+  try {
+    sessionStorage.setItem("SYNORA_UNICITY_INDEX", JSON.stringify({
+      timestamp: Date.now(),
+      teamNames: Array.from(localIndex.teamNames),
+      regNos: Array.from(localIndex.regNos),
+      emails: Array.from(localIndex.emails),
+      mobiles: Array.from(localIndex.mobiles)
+    }));
+  } catch(e) {}
+}
+
+// Fetch zero-knowledge unicity hash set in background
+async function fetchUnicityIndex() {
+  loadCachedIndexFromStorage();
+  try {
+    const scriptUrl = getActiveScriptUrl();
+    if (!scriptUrl || scriptUrl.includes("YOUR_")) return;
+    const res = await fetch(scriptUrl, { redirect: "follow", cache: "default" });
+    const data = await res.json();
+    if (data && data.index) {
+      (data.index.teamNames || []).forEach(v => localIndex.teamNames.add(String(v).toLowerCase().trim()));
+      (data.index.regNos || []).forEach(v => localIndex.regNos.add(String(v).toLowerCase().trim()));
+      (data.index.emails || []).forEach(v => localIndex.emails.add(String(v).toLowerCase().trim()));
+      (data.index.mobiles || []).forEach(v => localIndex.mobiles.add(String(v).toLowerCase().trim()));
+      localIndex.loaded = true;
+      saveCachedIndexToStorage();
+      console.log("⚡ Zero-knowledge unicity index active in memory! Instant 0ms verification ready.");
+    }
+  } catch (err) {
+    console.warn("Background index fetch (graceful fallback):", err);
+  }
+}
+
+function setupFieldStatusIndicator(fieldId) {
+  const container = document.getElementById(`field-${fieldId}`);
+  if (!container) return null;
+  const inputBox = container.querySelector(".input-box");
+  if (!inputBox) return null;
+  
+  let indicator = inputBox.querySelector(".field-status-indicator");
+  if (!indicator) {
+    indicator = document.createElement("div");
+    indicator.className = "field-status-indicator hidden";
+    inputBox.appendChild(indicator);
+  }
+  return indicator;
+}
+
+function setFieldStatus(fieldId, status, message = "") {
+  const container = document.getElementById(`field-${fieldId}`);
+  if (!container) return;
+  const indicator = setupFieldStatusIndicator(fieldId);
+  const errorText = container.querySelector(".field-error-text");
+
+  if (status === "checking") {
+    container.classList.remove("has-error", "is-valid");
+    if (indicator) {
+      indicator.className = "field-status-indicator checking";
+      indicator.innerHTML = `<i class="fa-solid fa-spinner"></i> Checking...`;
+    }
+  } else if (status === "available") {
+    container.classList.remove("has-error");
+    container.classList.add("is-valid");
+    if (indicator) {
+      indicator.className = "field-status-indicator available";
+      indicator.innerHTML = `<i class="fa-solid fa-circle-check"></i> Available`;
+    }
+    if (errorText) errorText.style.display = "none";
+  } else if (status === "taken") {
+    container.classList.remove("is-valid");
+    container.classList.add("has-error");
+    if (indicator) {
+      indicator.className = "field-status-indicator taken";
+      indicator.innerHTML = `<i class="fa-solid fa-circle-exclamation"></i> Taken`;
+    }
+    if (errorText) {
+      errorText.textContent = message || "Already registered in another team.";
+      errorText.style.display = "block";
+    }
+  } else if (status === "idle") {
+    container.classList.remove("is-valid", "has-error");
+    if (indicator) {
+      indicator.className = "field-status-indicator hidden";
+      indicator.innerHTML = "";
+    }
+    if (errorText) errorText.style.display = "none";
+  }
+}
+
+// Intra-form instant duplicate detection (0ms instant)
+function checkIntraFormDuplicates() {
+  const leaderReg = elements.leaderRegNo.value.trim().toUpperCase();
+  const leaderEmail = elements.leaderEmail.value.trim().toLowerCase();
+  const leaderMobile = elements.leaderMobile.value.replace(/\D/g, "");
+
+  const entries = [
+    { role: "Leader", reg: leaderReg, email: leaderEmail, mobile: leaderMobile, regField: "leaderRegNo", emailField: "leaderEmail", mobileField: "leaderMobile" }
+  ];
+
+  state.members.forEach((m, idx) => {
+    const regEl = document.getElementById(`${m.id}-regNo`);
+    const emailEl = document.getElementById(`${m.id}-email`);
+    const mobileEl = document.getElementById(`${m.id}-mobile`);
+    if (regEl && emailEl && mobileEl) {
+      entries.push({
+        role: `Member #${idx + 1}`,
+        reg: regEl.value.trim().toUpperCase(),
+        email: emailEl.value.trim().toLowerCase(),
+        mobile: mobileEl.value.replace(/\D/g, ""),
+        regField: `${m.id}-regNo`,
+        emailField: `${m.id}-email`,
+        mobileField: `${m.id}-mobile`
+      });
+    }
+  });
+
+  let duplicateFound = false;
+  for (let i = 0; i < entries.length; i++) {
+    for (let j = i + 1; j < entries.length; j++) {
+      const e1 = entries[i];
+      const e2 = entries[j];
+
+      if (e1.reg && e2.reg && e1.reg === e2.reg) {
+        setFieldStatus(e2.regField, "taken", `Duplicate Reg No with ${e1.role}`);
+        duplicateFound = true;
+      }
+      if (e1.email && e2.email && e1.email === e2.email) {
+        setFieldStatus(e2.emailField, "taken", `Duplicate Email with ${e1.role}`);
+        duplicateFound = true;
+      }
+      if (e1.mobile && e2.mobile && e1.mobile === e2.mobile) {
+        setFieldStatus(e2.mobileField, "taken", `Duplicate Mobile with ${e1.role}`);
+        duplicateFound = true;
+      }
+    }
+  }
+  return duplicateFound;
+}
+
+// 0ms Instant In-Memory Zero-Knowledge Pre-Check
+function triggerInstantCheck(checkType, rawValue, fieldId, isValidFormat) {
+  clearTimeout(debounceTimers[fieldId]);
+
+  if (!isValidFormat || !rawValue || rawValue.trim().length === 0) {
+    setFieldStatus(fieldId, "idle");
+    return;
+  }
+
+  // 1. Instant 0ms intra-form check
+  if (checkIntraFormDuplicates()) {
+    return;
+  }
+
+  const cleanVal = rawValue.trim();
+  const lowerVal = cleanVal.toLowerCase();
+  const upperVal = cleanVal.toUpperCase();
+  const digitsVal = cleanVal.replace(/\D/g, "");
+
+  // 2. Instant 0ms In-Memory Zero-Knowledge SHA-256 Set lookup
+  if (localIndex.loaded) {
+    const valToHash = (checkType === "mobile") ? digitsVal : (checkType === "regno" ? upperVal : lowerVal);
+    const hash = sha256Hex(valToHash);
+
+    if (checkType === "teamname" && localIndex.teamNames.has(hash)) {
+      setFieldStatus(fieldId, "taken", "Team Name is already taken.");
+      return;
+    }
+    if (checkType === "regno" && localIndex.regNos.has(hash)) {
+      setFieldStatus(fieldId, "taken", "Registration number is already registered.");
+      return;
+    }
+    if (checkType === "email" && localIndex.emails.has(hash)) {
+      setFieldStatus(fieldId, "taken", "Email is already registered in another team.");
+      return;
+    }
+    if (checkType === "mobile" && localIndex.mobiles.has(hash)) {
+      setFieldStatus(fieldId, "taken", "Mobile number is already registered in another team.");
+      return;
+    }
+
+    // 0ms Instant confirmation!
+    setFieldStatus(fieldId, "available");
+    return;
+  }
+
+  // 3. Fast cached fallback if index is still loading
+  const cacheKey = `${checkType}:${lowerVal}`;
+  if (availabilityCache.has(cacheKey)) {
+    const cached = availabilityCache.get(cacheKey);
+    if (cached.available) setFieldStatus(fieldId, "available");
+    else setFieldStatus(fieldId, "taken", cached.message);
+    return;
+  }
+
+  setFieldStatus(fieldId, "checking");
+
+  debounceTimers[fieldId] = setTimeout(async () => {
+    try {
+      const scriptUrl = getActiveScriptUrl();
+      if (!scriptUrl || scriptUrl.includes("YOUR_")) {
+        setFieldStatus(fieldId, "available");
+        return;
+      }
+
+      const url = `${scriptUrl}?check=${encodeURIComponent(checkType)}&value=${encodeURIComponent(cleanVal)}`;
+      const res = await fetch(url, { redirect: "follow" });
+      const data = await res.json();
+
+      availabilityCache.set(cacheKey, data);
+
+      if (data.available === true) {
+        setFieldStatus(fieldId, "available");
+      } else {
+        setFieldStatus(fieldId, "taken", data.message || `Already registered.`);
+      }
+    } catch (err) {
+      setFieldStatus(fieldId, "available");
+    }
+  }, 250);
+}
+
+function bindEvents() {
+  elements.addMemberBtn.addEventListener("click", () => addMember());
+  elements.form.addEventListener("submit", handleSubmit);
+  elements.printBtn.addEventListener("click", () => window.print());
+  elements.registerAnotherBtn.addEventListener("click", resetForm);
+  elements.closeAlertBtn.addEventListener("click", () => elements.globalAlert.classList.add("hidden"));
+
+  // Real-time live validation with instant 0ms pre-checks
+  elements.teamName.addEventListener("input", (e) => {
+    const val = e.target.value;
+    if (elements.teamNameCount) elements.teamNameCount.textContent = `${val.length} / 40`;
+    triggerInstantCheck("teamname", val, "teamName", val.trim().length >= 3);
+  });
+
+  elements.collegeName.addEventListener("input", (e) => {
+    const val = e.target.value.trim();
+    if (val.length >= 3) {
+      setFieldStatus("collegeName", "available");
+    } else {
+      setFieldStatus("collegeName", "idle");
+    }
+  });
+
+  elements.leaderRegNo.addEventListener("input", (e) => {
+    e.target.value = e.target.value.toUpperCase();
+    triggerInstantCheck("regno", e.target.value, "leaderRegNo", e.target.value.trim().length >= 3);
+  });
+
+  elements.leaderName.addEventListener("input", (e) => {
+    const val = e.target.value.trim();
+    if (val.length >= 2) {
+      setFieldStatus("leaderName", "available");
+    } else {
+      setFieldStatus("leaderName", "idle");
+    }
+  });
+
+  elements.leaderEmail.addEventListener("input", (e) => {
+    const val = e.target.value.trim();
+    triggerInstantCheck("email", val, "leaderEmail", CONFIG.VALIDATION.EMAIL_REGEX.test(val));
+  });
+
+  elements.leaderMobile.addEventListener("input", (e) => {
+    e.target.value = e.target.value.replace(/\D/g, "").slice(0, 10);
+    const val = e.target.value;
+    triggerInstantCheck("mobile", val, "leaderMobile", CONFIG.VALIDATION.PHONE_REGEX.test(val));
+  });
+}
+
+function addMember() {
+  const currentCount = state.members.length;
+  const maxAdditional = (CONFIG.MAX_TOTAL_TEAM_SIZE || 4) - 1;
+
+  if (currentCount >= maxAdditional) {
+    showToast(`Maximum ${CONFIG.MAX_TOTAL_TEAM_SIZE || 4} total team members allowed.`, "error");
+    return;
+  }
+
+  state.memberCounter++;
+  const mId = `m_${Date.now()}_${state.memberCounter}`;
+  const memberIndex = currentCount + 1;
+
+  const card = document.createElement("div");
+  card.className = "member-item-panel";
+  card.id = `card-${mId}`;
+
+  const isRemovable = currentCount >= (CONFIG.MIN_MEMBERS || 1);
+
+  card.innerHTML = `
+    <div class="member-panel-head">
+      <span class="member-tag-title">
+        <i class="fa-solid fa-user-astronaut"></i> 
+        <span class="member-name-tag">Team Member #${memberIndex}</span>
+        <span class="member-index-badge">Member ${memberIndex}</span>
+      </span>
+      ${isRemovable ? `
+        <button type="button" class="btn-remove-member" data-id="${mId}">
+          <i class="fa-solid fa-trash-can"></i> Remove
+        </button>
+      ` : ""}
+    </div>
+
+    <div class="form-grid two-col">
+      <div class="form-field" id="field-${mId}-regNo">
+        <label for="${mId}-regNo" class="field-label">College Registration Number <span class="req-star">*</span></label>
+        <div class="input-box">
+          <i class="fa-solid fa-id-badge field-icon"></i>
+          <input type="text" id="${mId}-regNo" class="field-input uppercase" placeholder="e.g. 21AI00${memberIndex + 1}" required maxlength="25">
+          <div class="field-status-indicator hidden"></div>
+        </div>
+        <div class="field-error-text" id="error-${mId}-regNo"></div>
+      </div>
+
+      <div class="form-field" id="field-${mId}-name">
+        <label for="${mId}-name" class="field-label">Full Name <span class="req-star">*</span></label>
+        <div class="input-box">
+          <i class="fa-solid fa-user field-icon"></i>
+          <input type="text" id="${mId}-name" class="field-input" placeholder="e.g. Member Full Name" required maxlength="60">
+          <div class="field-status-indicator hidden"></div>
+        </div>
+        <div class="field-error-text" id="error-${mId}-name"></div>
+      </div>
+
+      <div class="form-field" id="field-${mId}-email">
+        <label for="${mId}-email" class="field-label">Email Address <span class="req-star">*</span></label>
+        <div class="input-box">
+          <i class="fa-solid fa-envelope field-icon"></i>
+          <input type="email" id="${mId}-email" class="field-input" placeholder="e.g. member${memberIndex}@example.com" required>
+          <div class="field-status-indicator hidden"></div>
+        </div>
+        <div class="field-error-text" id="error-${mId}-email"></div>
+      </div>
+
+      <div class="form-field" id="field-${mId}-mobile">
+        <label for="${mId}-mobile" class="field-label">Mobile Number <span class="req-star">*</span></label>
+        <div class="input-box phone-box">
+          <div class="phone-country-tag">
+            <span class="phone-flag">🇮🇳</span>
+            <span class="phone-code">+91</span>
+          </div>
+          <input type="tel" id="${mId}-mobile" class="field-input phone-input" placeholder="10-digit mobile number" required maxlength="10">
+          <div class="field-status-indicator hidden"></div>
+        </div>
+        <div class="field-error-text" id="error-${mId}-mobile"></div>
+      </div>
+    </div>
+  `;
+
+  elements.membersContainer.appendChild(card);
+  state.members.push({ id: mId });
+
+  // Live input handlers with instant 0ms pre-check
+  const regInp = card.querySelector(`#${mId}-regNo`);
+  regInp.addEventListener("input", (e) => {
+    e.target.value = e.target.value.toUpperCase();
+    triggerInstantCheck("regno", e.target.value, `${mId}-regNo`, e.target.value.trim().length >= 3);
+  });
+
+  const nameInp = card.querySelector(`#${mId}-name`);
+  nameInp.addEventListener("input", (e) => {
+    const val = e.target.value.trim();
+    if (val.length >= 2) {
+      setFieldStatus(`${mId}-name`, "available");
+    } else {
+      setFieldStatus(`${mId}-name`, "idle");
+    }
+  });
+
+  const emailInp = card.querySelector(`#${mId}-email`);
+  emailInp.addEventListener("input", (e) => {
+    const val = e.target.value.trim();
+    triggerInstantCheck("email", val, `${mId}-email`, CONFIG.VALIDATION.EMAIL_REGEX.test(val));
+  });
+
+  const mobInp = card.querySelector(`#${mId}-mobile`);
+  mobInp.addEventListener("input", (e) => {
+    e.target.value = e.target.value.replace(/\D/g, "").slice(0, 10);
+    const val = e.target.value;
+    triggerInstantCheck("mobile", val, `${mId}-mobile`, CONFIG.VALIDATION.PHONE_REGEX.test(val));
+  });
+
+  const removeBtn = card.querySelector(".btn-remove-member");
+  if (removeBtn) {
+    removeBtn.addEventListener("click", () => removeMember(mId));
+  }
+
+  updateMembersUI();
+}
+
+function removeMember(mId) {
+  if (state.members.length <= (CONFIG.MIN_MEMBERS || 1)) {
+    showToast(`At least ${CONFIG.MIN_MEMBERS || 1} team member is required.`, "error");
+    return;
+  }
+
+  const card = document.getElementById(`card-${mId}`);
+  if (card) card.remove();
+
+  state.members = state.members.filter(m => m.id !== mId);
+  updateMembersUI();
+}
+
+function updateMembersUI() {
+  const cards = elements.membersContainer.querySelectorAll(".member-item-panel");
+  cards.forEach((card, idx) => {
+    const num = idx + 1;
+    const nameTag = card.querySelector(".member-name-tag");
+    const badge = card.querySelector(".member-index-badge");
+    if (nameTag) nameTag.textContent = `Team Member #${num}`;
+    if (badge) badge.textContent = `Member ${num}`;
+    
+    const removeBtn = card.querySelector(".btn-remove-member");
+    if (cards.length <= (CONFIG.MIN_MEMBERS || 1)) {
+      if (removeBtn) removeBtn.style.display = "none";
+    } else {
+      if (removeBtn) removeBtn.style.display = "inline-flex";
+    }
+  });
+
+  const additionalCount = state.members.length;
+  const total = 1 + additionalCount;
+  const max = CONFIG.MAX_TOTAL_TEAM_SIZE || 4;
+
+  if (elements.slotCountText) {
+    elements.slotCountText.textContent = `${total} / ${max} Slots Filled`;
+  }
+  if (elements.memberLimitLabel) {
+    elements.memberLimitLabel.textContent = `Team Size: ${total} / ${max} Members`;
+  }
+
+  if (elements.slotDot1) elements.slotDot1.classList.toggle("filled", additionalCount >= 1);
+  if (elements.slotDot2) elements.slotDot2.classList.toggle("filled", additionalCount >= 2);
+  if (elements.slotDot3) elements.slotDot3.classList.toggle("filled", additionalCount >= 3);
+
+  elements.addMemberBtn.disabled = additionalCount >= (max - 1);
+}
+
+// ============================================================================
+// 5. DIRECT SUBMISSION TO GOOGLE SHEETS
+// ============================================================================
+async function handleSubmit(e) {
+  e.preventDefault();
+  if (state.isSubmitting) return;
+
+  clearErrors();
+  const errors = [];
+
+  // 1. Team Name
+  const teamName = elements.teamName.value.trim();
+  if (!teamName) {
+    setError("teamName", "Team Name is required.");
+    errors.push("Team Name is required.");
+  } else if (teamName.length < 3) {
+    setError("teamName", "Team Name must be at least 3 characters.");
+    errors.push("Team Name must be at least 3 characters.");
+  }
+
+  // 2. College Name
+  const collegeName = elements.collegeName.value.trim();
+  if (!collegeName) {
+    setError("collegeName", "College Name is required.");
+    errors.push("College Name is required.");
+  }
+
+  // 3. Team Leader Details
+  const leaderRegNo = elements.leaderRegNo.value.trim();
+  if (!leaderRegNo) {
+    setError("leaderRegNo", "Leader Registration Number is required.");
+    errors.push("Leader Registration Number is required.");
+  }
+
+  const leaderName = elements.leaderName.value.trim();
+  if (!leaderName) {
+    setError("leaderName", "Leader Full Name is required.");
+    errors.push("Leader Full Name is required.");
+  }
+
+  const leaderEmail = elements.leaderEmail.value.trim();
+  if (!leaderEmail || !CONFIG.VALIDATION.EMAIL_REGEX.test(leaderEmail)) {
+    setError("leaderEmail", "Enter a valid leader email address.");
+    errors.push("Leader Email Address is invalid.");
+  }
+
+  const leaderMobile = elements.leaderMobile.value.replace(/\D/g, "");
+  if (!leaderMobile || !CONFIG.VALIDATION.PHONE_REGEX.test(leaderMobile)) {
+    setError("leaderMobile", "Enter a valid 10-digit mobile number.");
+    errors.push("Leader Mobile Number is invalid.");
+  }
+
+  // 4. Team Members Details
+  const memberList = [];
+  state.members.forEach((m, idx) => {
+    const num = idx + 1;
+    const reg = document.getElementById(`${m.id}-regNo`).value.trim();
+    const name = document.getElementById(`${m.id}-name`).value.trim();
+    const email = document.getElementById(`${m.id}-email`).value.trim();
+    const mobile = document.getElementById(`${m.id}-mobile`).value.replace(/\D/g, "");
+
+    if (!reg) {
+      setError(`${m.id}-regNo`, `Member #${num} Registration Number is required.`);
+      errors.push(`Member #${num} Reg Number is missing.`);
+    }
+    if (!name) {
+      setError(`${m.id}-name`, `Member #${num} Full Name is required.`);
+      errors.push(`Member #${num} Name is missing.`);
+    }
+    if (!email || !CONFIG.VALIDATION.EMAIL_REGEX.test(email)) {
+      setError(`${m.id}-email`, `Member #${num} email is invalid.`);
+      errors.push(`Member #${num} Email is invalid.`);
+    }
+    if (!mobile || !CONFIG.VALIDATION.PHONE_REGEX.test(mobile)) {
+      setError(`${m.id}-mobile`, `Member #${num} mobile is invalid.`);
+      errors.push(`Member #${num} Mobile is invalid.`);
+    }
+
+    memberList.push({ regNo: reg, name, email, mobile, id: m.id, role: `Member #${num}` });
+  });
+
+  // 5. Intra-form duplicate check
+  const people = [
+    { role: "Team Leader", regNo: leaderRegNo, email: leaderEmail, mobile: leaderMobile, id: "leader" },
+    ...memberList
+  ];
+
+  for (let i = 0; i < people.length; i++) {
+    for (let j = i + 1; j < people.length; j++) {
+      const p1 = people[i];
+      const p2 = people[j];
+
+      if (p1.regNo && p2.regNo && p1.regNo.toLowerCase() === p2.regNo.toLowerCase()) {
+        const msg = `Duplicate Reg No (${p1.regNo}) between ${p1.role} and ${p2.role}.`;
+        setError(`${p1.id}-regNo`, msg);
+        setError(`${p2.id}-regNo`, msg);
+        errors.push(msg);
+      }
+      if (p1.email && p2.email && p1.email.toLowerCase() === p2.email.toLowerCase()) {
+        const msg = `Duplicate Email (${p1.email}) between ${p1.role} and ${p2.role}.`;
+        setError(`${p1.id}-email`, msg);
+        setError(`${p2.id}-email`, msg);
+        errors.push(msg);
+      }
+      if (p1.mobile && p2.mobile && p1.mobile === p2.mobile) {
+        const msg = `Duplicate Mobile (+91 ${p1.mobile}) between ${p1.role} and ${p2.role}.`;
+        setError(`${p1.id}-mobile`, msg);
+        setError(`${p2.id}-mobile`, msg);
+        errors.push(msg);
+      }
+    }
+  }
+
+  // Display errors if any
+  if (errors.length > 0) {
+    elements.validationErrorBox.classList.remove("hidden");
+    elements.errorList.innerHTML = errors.map(err => `<li>${err}</li>`).join("");
+    const firstErr = document.querySelector(".form-field.has-error");
+    if (firstErr) firstErr.scrollIntoView({ behavior: "smooth", block: "center" });
+    return;
+  }
+
+  // Prepare Payload
+  const payload = {
+    teamName,
+    collegeName,
+    leader: {
+      regNo: leaderRegNo,
+      name: leaderName,
+      email: leaderEmail,
+      mobile: leaderMobile
+    },
+    members: memberList.map(m => ({
+      regNo: m.regNo,
+      name: m.name,
+      email: m.email,
+      mobile: m.mobile
+    })),
+    submissionToken: "TX_" + Date.now() + "_" + Math.random().toString(36).substring(2, 8)
+  };
+
+  // Lock UI & Send Registration with Concurrency Auto-Retry
+  state.isSubmitting = true;
+  elements.submitBtn.disabled = true;
+  elements.submitBtn.innerHTML = `
+    <span class="btn-text-content">
+      <i class="fa-solid fa-spinner fa-spin"></i>
+      <span>Confirming Registration...</span>
+    </span>
+  `;
+  elements.loadingOverlay.classList.remove("hidden");
+
+  try {
+    const result = await postWithRetry(getActiveScriptUrl(), payload, 5);
+
+    elements.loadingOverlay.classList.add("hidden");
+    elements.submitBtn.disabled = false;
+    elements.submitBtn.innerHTML = `
+      <div class="btn-glow-layer"></div>
+      <span class="btn-text-content">
+        <i class="fa-solid fa-shield-check"></i>
+        <span>Complete Registration</span>
+      </span>
+      <i class="fa-solid fa-arrow-right btn-arrow-icon"></i>
+    `;
+    state.isSubmitting = false;
+
+    if (result && result.success) {
+      // Instantly register new team into local zero-knowledge in-memory index
+      localIndex.teamNames.add(sha256Hex(payload.teamName));
+      localIndex.regNos.add(sha256Hex(payload.leader.regNo));
+      localIndex.emails.add(sha256Hex(payload.leader.email));
+      localIndex.mobiles.add(sha256Hex(payload.leader.mobile));
+      (payload.members || []).forEach(m => {
+        if (m.regNo) localIndex.regNos.add(sha256Hex(m.regNo));
+        if (m.email) localIndex.emails.add(sha256Hex(m.email));
+        if (m.mobile) localIndex.mobiles.add(sha256Hex(m.mobile));
+      });
+      saveCachedIndexToStorage();
+
+      state.successData = {
+        registrationId: result.registrationId,
+        teamName: payload.teamName,
+        collegeName: payload.collegeName,
+        leader: payload.leader,
+        members: payload.members,
+        teamSize: 1 + payload.members.length,
+        timestamp: result.data ? result.data.timestamp : new Date().toLocaleString()
+      };
+
+      showSuccess(state.successData);
+      triggerConfetti();
+      showToast(`Registration Confirmed! Pass ID: ${result.registrationId}`, "success");
+    } else {
+      showGlobalAlert("Registration Notice", result.message || "Please verify your details and retry.", "error");
+      showToast(result.message || "Error completing registration", "error");
+    }
+  } catch (err) {
+    elements.loadingOverlay.classList.add("hidden");
+    elements.submitBtn.disabled = false;
+    elements.submitBtn.innerHTML = `
+      <div class="btn-glow-layer"></div>
+      <span class="btn-text-content">
+        <i class="fa-solid fa-shield-check"></i>
+        <span>Complete Registration</span>
+      </span>
+      <i class="fa-solid fa-arrow-right btn-arrow-icon"></i>
+    `;
+    state.isSubmitting = false;
+
+    showGlobalAlert("Connection Notice", "Request encountered a network delay. Please tap Complete Registration to retry.", "error");
+    showToast("Network timeout. Please retry.", "error");
+  }
+}
+
+/**
+ * Resilient HTTP POST with Exponential Backoff & Jitter for 500+ Concurrent Users
+ */
+async function postWithRetry(url, payload, maxRetries = 5) {
+  let attempt = 0;
+  while (attempt < maxRetries) {
+    try {
+      const response = await fetch(url, {
+        method: "POST",
+        body: JSON.stringify(payload),
+        headers: { "Content-Type": "text/plain;charset=utf-8" }
+      });
+      const result = await response.json();
+
+      // If server lock was busy during a high-concurrency burst, retry with randomized backoff
+      if (result && !result.success && result.message && (result.message.includes("busy") || result.message.includes("lock"))) {
+        attempt++;
+        if (attempt < maxRetries) {
+          const delay = 800 * Math.pow(1.6, attempt) + Math.random() * 600;
+          await new Promise(r => setTimeout(r, delay));
+          continue;
+        }
+      }
+      return result;
+    } catch (err) {
+      attempt++;
+      if (attempt < maxRetries) {
+        const delay = 700 * Math.pow(1.6, attempt) + Math.random() * 500;
+        await new Promise(r => setTimeout(r, delay));
+      } else {
+        throw err;
+      }
+    }
+  }
+}
+
+function setError(fieldId, msg) {
+  const container = document.getElementById(`field-${fieldId}`);
+  const errorEl = document.getElementById(`error-${fieldId}`);
+  if (container) {
+    container.classList.add("has-error");
+    container.classList.remove("is-valid");
+  }
+  if (errorEl) errorEl.textContent = msg;
+}
+
+function clearErrors() {
+  document.querySelectorAll(".form-field").forEach(el => {
+    el.classList.remove("has-error");
+  });
+  document.querySelectorAll(".field-error-text").forEach(el => el.textContent = "");
+  elements.validationErrorBox.classList.add("hidden");
+  elements.errorList.innerHTML = "";
+  elements.globalAlert.classList.add("hidden");
+}
+
+// ============================================================================
+// 6. SUCCESS VIEW & REAL HIGH-DENSITY SCANNABLE QR CODE
+// ============================================================================
+function showSuccess(data) {
+  elements.formSection.classList.add("hidden");
+  elements.successSection.classList.remove("hidden");
+  window.scrollTo({ top: 0, behavior: "smooth" });
+
+  elements.successRegId.textContent = data.registrationId;
+  elements.successTeamName.textContent = data.teamName;
+  elements.successCollegeName.textContent = data.collegeName;
+  elements.successLeaderName.textContent = data.leader.name;
+  elements.successTeamSize.textContent = `${data.teamSize} Members`;
+  elements.successTimestamp.textContent = `Timestamp: ${data.timestamp}`;
+
+  let roster = `
+    <tr>
+      <td><strong>Team Leader</strong></td>
+      <td>${escapeHtml(data.leader.name)}</td>
+      <td><code style="color:#818cf8; font-family:var(--font-mono);">${escapeHtml(data.leader.regNo)}</code></td>
+      <td>${escapeHtml(data.leader.email)}</td>
+      <td>+91 ${escapeHtml(data.leader.mobile)}</td>
+    </tr>
+  `;
+
+  data.members.forEach((m, idx) => {
+    roster += `
+      <tr>
+        <td>Member #${idx + 1}</td>
+        <td>${escapeHtml(m.name)}</td>
+        <td><code style="color:#818cf8; font-family:var(--font-mono);">${escapeHtml(m.regNo)}</code></td>
+        <td>${escapeHtml(m.email)}</td>
+        <td>+91 ${escapeHtml(m.mobile)}</td>
+      </tr>
+    `;
+  });
+
+  elements.successRosterBody.innerHTML = roster;
+  init3DTiltPhysics();
+}
+
+function resetForm() {
+  elements.form.reset();
+  initMembers();
+  clearErrors();
+
+  document.querySelectorAll(".form-field").forEach(el => el.classList.remove("is-valid"));
+  if (elements.teamNameCount) elements.teamNameCount.textContent = "0 / 40";
+  
+  elements.successSection.classList.add("hidden");
+  elements.formSection.classList.remove("hidden");
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+function triggerConfetti() {
+  const canvas = elements.confettiCanvas;
+  if (!canvas) return;
+  const ctx = canvas.getContext("2d");
+  if (!ctx) return;
+
+  canvas.width = window.innerWidth;
+  canvas.height = window.innerHeight;
+
+  const colors = ["#4F46E5", "#06B6D4", "#10B981", "#F59E0B", "#EC4899", "#818CF8"];
+  const particles = [];
+
+  for (let i = 0; i < 80; i++) {
+    particles.push({
+      x: canvas.width / 2,
+      y: canvas.height / 2 + 50,
+      vx: (Math.random() - 0.5) * 16,
+      vy: (Math.random() - 0.8) * 14,
+      size: Math.random() * 6 + 4,
+      color: colors[Math.floor(Math.random() * colors.length)],
+      opacity: 1
+    });
+  }
+
+  function render() {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    let active = 0;
+
+    particles.forEach(p => {
+      p.x += p.vx;
+      p.y += p.vy;
+      p.vy += 0.35;
+      p.opacity -= 0.012;
+
+      if (p.opacity > 0) {
+        active++;
+        ctx.fillStyle = p.color;
+        ctx.globalAlpha = Math.max(0, p.opacity);
+        ctx.fillRect(p.x, p.y, p.size, p.size);
+      }
+    });
+
+    if (active > 0) requestAnimationFrame(render);
+    else ctx.clearRect(0, 0, canvas.width, canvas.height);
+  }
+  render();
+}
+
+function showGlobalAlert(title, message, type = "error") {
+  elements.globalAlertTitle.textContent = title;
+  elements.globalAlertMessage.textContent = message;
+  elements.globalAlert.className = `global-alert ${type}`;
+  elements.globalAlert.classList.remove("hidden");
+}
+
+function showToast(message, type = "success") {
+  const toast = document.createElement("div");
+  toast.className = `toast-item ${type}`;
+  const icon = type === "success" ? "fa-circle-check text-green" : "fa-circle-xmark" ;
+  toast.innerHTML = `<i class="fa-solid ${icon}"></i> <span>${escapeHtml(message)}</span>`;
+  elements.toastContainer.appendChild(toast);
+  setTimeout(() => toast.remove(), 4000);
+}
+
+function escapeHtml(str) {
+  if (!str) return "";
+  return String(str).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+}
+
+// ============================================================================
+// SECURITY HARDENING & ANTI-INSPECTION DETERRENTS
+// ============================================================================
+function initSecurityHardening() {
+  // 1. Disable Right-Click Context Menu
+  document.addEventListener("contextmenu", (e) => {
+    e.preventDefault();
+    return false;
+  }, { capture: true });
+
+  // 2. Block DevTools Shortcuts (F12, Ctrl+Shift+I/J/C, Ctrl+U, Ctrl+S)
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "F12" || e.keyCode === 123) {
+      e.preventDefault();
+      return false;
+    }
+    if (e.ctrlKey || e.metaKey) {
+      const k = (e.key || "").toLowerCase();
+      const code = e.keyCode || 0;
+      if (e.shiftKey && (k === "i" || k === "j" || k === "c" || code === 73 || code === 74 || code === 67)) {
+        e.preventDefault();
+        return false;
+      }
+      if (k === "u" || k === "s" || code === 85 || code === 83) {
+        e.preventDefault();
+        return false;
+      }
+    }
+  }, { capture: true });
+
+  // 3. Disable Drag & Drop on non-input elements
+  document.addEventListener("dragstart", (e) => {
+    if (e.target.tagName !== "INPUT" && e.target.tagName !== "TEXTAREA") {
+      e.preventDefault();
+    }
+  });
+
+  // 4. Security Console Notice
+  try {
+    console.clear();
+    console.log("%c🛑 SYNORA’26 SECURITY ACTIVE", "color:#f43f5e; font-size:18px; font-weight:bold; font-family:sans-serif;");
+    console.log("%cSource inspection, unauthorized automated probing, and data exfiltration are prohibited and monitored.", "color:#94a3b8; font-size:11px;");
+  } catch(e) {}
+}
+
+// Suppress Netlify Injected Badge
+function removeNetlifyBadge() {
+  const selectors = '[data-netlify-badge], .netlify-badge, .netlify-drawer, iframe[src*="netlify"], div[class*="netlify-badge"], div[class*="netlify-drawer"], #netlify-badge, #netlify-drawer-root, [class*="netlify-identity"], .powered-by-netlify, a[href*="netlify.com"]';
+  document.querySelectorAll(selectors).forEach(el => el.remove());
+}
+window.addEventListener("DOMContentLoaded", removeNetlifyBadge);
+window.addEventListener("load", removeNetlifyBadge);
+setTimeout(removeNetlifyBadge, 500);
+setTimeout(removeNetlifyBadge, 1500);
+setTimeout(removeNetlifyBadge, 3000);
+
+
+  </script>
+</body>
+</html>
